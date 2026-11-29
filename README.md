@@ -10,6 +10,66 @@ A creative entertainment workspace for building cinematic adventures, casting ch
 
 [Product guide](docs/PRODUCT.md) · [Architecture](docs/ARCHITECTURE.md) · [Interactive gallery](docs/GALLERY.html) · [Quick start](#quick-start) · [API](docs/API.md)
 
+## 🌟 Beyond Watching Movies — Become Part of the Story
+
+CineVerse reimagines entertainment as a personalised, participatory
+and agent-driven creative experience. Don't just watch your favourite
+cinematic worlds — imagine new adventures within them.
+
+### 🎬 Star in Your Own Movie
+
+Imagine exploring ancient temples alongside Dwayne Johnson, embarking
+on a Tom Cruise-inspired action adventure, or entering a futuristic
+world inspired by Keanu Reeves.
+
+- Cast yourself and your friends into personalised cinematic stories.
+- Define character roles, relationships, missions and storylines.
+- Use personal photographs and authorised character references.
+- Direct your own Hollywood-inspired adventures through specialist AI agents.
+
+### 🏆 Create Your Dream WWE Matches
+
+What if Seth Rollins challenged The Undertaker at WrestleMania?
+What if legendary wrestlers from different generations competed
+in the same championship?
+
+- Design custom dream matches and championship tournaments.
+- Bring together wrestling legends across different eras.
+- Create fictional rivalries, dramatic entrances and comeback stories.
+- Use dedicated Wrestling Booker and Choreographer agents to plan
+  match progression, storytelling and cinematic presentation.
+
+### 🕰️ Nostalgia Cinema — Relive Precious Hollywood Moments
+
+Rediscover the magic of your favourite Hollywood eras through entirely
+new creative possibilities.
+
+- Reimagine iconic cinematic moments with alternative storylines.
+- Create imaginary sequels to stories you wish had continued.
+- Revisit beloved cinematic worlds through new adventures.
+- Explore what-if scenarios, alternate endings and cross-era stories.
+
+### 🌍 Your Favourite Worlds, Your Own Adventures
+
+Imagine the magic of animated kingdoms, Pokémon-inspired creature
+adventures, Sonic-style speed journeys and Hollywood multiverse crossovers.
+
+- Explore enchanted kingdoms and futuristic gaming worlds.
+- Create original adventures inspired by beloved entertainment genres.
+- Combine characters and worlds through continuity-aware storytelling.
+- Transform personal memories into imaginative cinematic experiences.
+
+### 🍿 Create Together. Premiere Together.
+
+Entertainment becomes a shared creative experience through collaborative
+storytelling, personal casting, media editing, community discovery,
+social sharing and synchronised watch parties.
+
+Powered by **24 AI agent roles, 13 hierarchical LangGraph subgraphs
+and six persistent memory layers**, CineVerse connects creative imagination
+with intelligent, human-controlled production workflows.
+
+
 ## Product demo
 
 [![Watch the CineVerse product demo](https://img.shields.io/badge/Watch%20Product%20Demo-Loom-625DF5?logo=loom&logoColor=white)](https://www.loom.com/share/cb0d0ffa0c624294868b7ffa71b4fb19)

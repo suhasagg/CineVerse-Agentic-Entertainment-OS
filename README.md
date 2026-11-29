@@ -408,3 +408,23 @@ See [Deployment Guide](docs/DEPLOYMENT.md), [Media Provenance](docs/MEDIA_DATASE
 --- |
 [![Responsive themed reference board](docs/screenshots/111-mobile-reference-boards.jpg)](docs/screenshots/111-mobile-reference-boards.jpg) |
 
+
+### Bundled Media
+
+The two custom media sources are configured in the CineVerse media vault:
+
+- [Hollywood dataset 01](https://photos.app.goo.gl/GY9AzU1WNC2EwTWQ6)
+- [WWE dataset 02](https://photos.app.goo.gl/NdNDfB9NjzSBgWAo9)
+
+#### Copyright and Media Usage Disclaimer
+
+The referenced media assets are intended solely for technical demonstration, creative prototyping, contextual retrieval and illustration of CineVerse's agentic entertainment workflows.
+
+**No copyrighted images, videos, celebrity likenesses or proprietary character datasets have been used to train or fine-tune any AI model as part of the CineVerse project.** Media references are used for creative planning and application demonstration, not model-weight training.
+
+All third-party images, videos, characters, celebrity likenesses, trademarks and franchise-related intellectual property remain subject to the rights of their respective owners. CineVerse does not claim ownership of these assets and is not affiliated with, endorsed by or sponsored by Hollywood studios, WWE, individual performers or other rights holders.
+
+The inclusion of reference media does not constitute a copyright licence or grant permission for reproduction, redistribution, commercial exploitation or derivative content creation. Users must obtain all necessary licences, permissions and likeness consent before using protected media in generated or publicly distributed content.
+
+For commercial deployment, only original, appropriately licensed or explicitly authorised media assets should be used.
+

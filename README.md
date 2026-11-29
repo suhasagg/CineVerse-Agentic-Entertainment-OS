@@ -4,7 +4,7 @@
 
 A creative entertainment workspace for building cinematic adventures, casting characters, collaborating with friends and hosting shared premieres. Choose a world, direct a story, and bring together specialist AI agents, your own media, and a human-controlled production workflow.
 
-![Discover CineVerse](docs/screenshots/01-discover.jpg)
+![Discover CineVerse](docs/screenshots/01-discover-b.jpg)
 
 **13 domain graphs · 24 agent roles · six persistent memory layers · 111 application screens · 94 private reference images**
 

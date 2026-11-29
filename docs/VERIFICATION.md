@@ -1,6 +1,1 @@
-# Verification
 
-- Consolidated application: 24 automated tests; 22 passed and two skipped because native LangGraph is unavailable in this environment. Tests cover specialist validation, route/repair, approval/stale revision, memory isolation, API/social permission gates and provider boundary.
-- 111 fresh Chromium captures from actual consolidated UI and local API fixture state; zero browser JavaScript page errors. The capture includes a locally assembled FFmpeg montage and approval/rejection states. Snapshot capture is not live external-service E2E. New theme boards transfer selected assets to the creative brief; social screens show composer preparation, not actual publication.
-- 94 original image SHA-256 hashes verified; 80 feature-tagged. References were obtained from individual files in the unzipped Drive folders, with private/unverified rights status. No media ZIP used.
-- Native graph execution and external OAuth/provider services remain unverified. CI is configured to install LangGraph and run native tests. PostgreSQL/pgvector deployment not tested here. Prior workspace data/checkpoint migration was not performed; the package ships with a clean source tree, no workspace state.

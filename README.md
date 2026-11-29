@@ -128,7 +128,7 @@ CineVerse/
 ```
 
 ## Implementation and deployment status
-This is a production-oriented single trusted workspace. Native LangGraph execution, optional PostgreSQL/pgvector, paid generation and external OAuth publishing require validation in a configured environment; the local compatibility path and API were tested. Voice, music, avatar and spatial specialists produce plans, not verified voice clones, de-aging or native stereoscopic video. No public streaming service or licensed character marketplace is deployed. Do not redistribute the bundled private reference art without rights. See [deployment](docs/DEPLOYMENT.md), [media provenance](docs/MEDIA_DATASETS.md) and [verification](docs/VERIFICATION.md).
+This is a production-oriented single trusted workspace. Native LangGraph execution, optional PostgreSQL/pgvector, paid generation and external OAuth publishing require validation in a configured environment; the local compatibility path and API were tested. Voice, music, avatar and spatial specialists produce plans, de-aging or native stereoscopic video. No public streaming service or licensed character marketplace is deployed. Do not redistribute the bundled private reference art without rights. See [deployment](docs/DEPLOYMENT.md), [media provenance](docs/MEDIA_DATASETS.md) and [verification](docs/VERIFICATION.md).
 
 ## Complete application gallery
 

@@ -10,6 +10,12 @@ A creative entertainment workspace for building cinematic adventures, casting ch
 
 [Product guide](docs/PRODUCT.md) · [Architecture](docs/ARCHITECTURE.md) · [Interactive gallery](docs/GALLERY.html) · [Quick start](#quick-start) · [API](docs/API.md)
 
+## Product demo
+
+[![Watch the CineVerse product demo](https://img.shields.io/badge/Watch%20Product%20Demo-Loom-625DF5?logo=loom&logoColor=white)](https://www.loom.com/share/cb0d0ffa0c624294868b7ffa71b4fb19)
+
+[Watch the 10-minute CineVerse walkthrough on Loom](https://www.loom.com/share/cb0d0ffa0c624294868b7ffa71b4fb19) — explore creative universes, specialist agent workflows, persistent memory, personal casting, collaborative editing, local rendering, social sharing and watch parties.
+
 ## Explore the CineVerse worlds
 
 | Experience | What you can create |

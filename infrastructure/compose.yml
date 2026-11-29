@@ -1,0 +1,32 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: cineverse
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: cineverse
+    volumes:
+      - cv-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U cineverse"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  app:
+    build:
+      context: ..
+      dockerfile: infrastructure/Dockerfile.postgres
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      CINEVERSE_WORKSPACE_PASSWORD: ${CINEVERSE_WORKSPACE_PASSWORD:?set workspace password}
+      CINEVERSE_POSTGRES_DSN: ${CINEVERSE_POSTGRES_DSN:?set DSN with URL-encoded password}
+      CINEVERSE_REQUIRE_LANGGRAPH: "1"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - cv-data:/data
+volumes:
+  cv-postgres:
+  cv-data:

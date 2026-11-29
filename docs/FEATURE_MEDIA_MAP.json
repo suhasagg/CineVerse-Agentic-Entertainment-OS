@@ -1,0 +1,751 @@
+[
+  {
+    "feature": "Hollywood Studio",
+    "screenshots": [
+      "04-brief-01.jpg",
+      "19-production-01.jpg",
+      "73-graph-cinema.jpg",
+      "92-reference-hollywood-studio.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/OnXylnIW2ffcYmgyav7J--1--yovsf.jpg",
+      "bundled_media/hollywood/mDj7eR1dQqHTGV7E52hF--1--o0vka.jpg",
+      "bundled_media/hollywood/rzhD7RTmjtQBnKzDNUiO--3--hadjn.jpg",
+      "bundled_media/hollywood/7Bq3w75PkoR81NwGDCaB--1--8eih8.jpg",
+      "bundled_media/hollywood/9UyvTNnJbXNkY8pGpkiE--2--161mi.jpg",
+      "bundled_media/hollywood/G2ETKp2pxxDaBAPuaFHl--3--sc6yr.jpg",
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/H34gwpIwTKRpbRK5oIpT--4--4mpon.jpg",
+      "bundled_media/hollywood/30CqmhucuUUA1bKpWCfr-1.jpg",
+      "bundled_media/hollywood/46kcpKT4dmv3eSaNYab2--3--itnh6.jpg",
+      "bundled_media/hollywood/707agzvQfZ9W2HFBxfUO--1--s3nif.jpg",
+      "bundled_media/hollywood/9UyvTNnJbXNkY8pGpkiE--1--kzb0i.jpg",
+      "bundled_media/hollywood/UUR7XhrmGvzJkBMpYxfb--2--okagb.jpg",
+      "bundled_media/hollywood/ZCDmKVFGUDD1jvsGBXny--1--xouu5.jpg",
+      "bundled_media/hollywood/ashtoncoralreef.jpg",
+      "bundled_media/hollywood/ashtonkutcher4.jpg",
+      "bundled_media/hollywood/ayHJzxBXX0znXK9ytgUd--3--e92pd.jpg",
+      "bundled_media/hollywood/keanucrystal3.jpg",
+      "bundled_media/hollywood/tzkzFWhO7Ll86D6tIkrq--4--yyxgm.jpg",
+      "bundled_media/hollywood/tomcruisetc3.jpg",
+      "bundled_media/hollywood/dwayne3(1).jpg",
+      "bundled_media/hollywood/dwaynepyramid.jpg",
+      "bundled_media/hollywood/dwayne1(2).jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Dream Wrestling",
+    "screenshots": [
+      "05-brief-02.jpg",
+      "20-production-02.jpg",
+      "74-graph-wrestling.jpg",
+      "97-reference-dream-wrestling.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/eZ6DAccnUHxyoYQXRvfL--3--kwng7.jpg",
+      "bundled_media/wwe/3c2fd75e-c3d6-4967-86eb-479c958b8a43.webp",
+      "bundled_media/wwe/724f3f56-d1c2-4bba-a221-0906969a0673.webp",
+      "bundled_media/wwe/db896dd1-fb15-4975-85c7-12c84b8a9324.webp",
+      "bundled_media/hollywood/2D7mQlp9UBBDo6TKg6Ks--1--3vku0.jpg",
+      "bundled_media/wwe/0ed08b57-d299-4912-8fa4-b502292fa4cd.webp",
+      "bundled_media/wwe/10ef527a-56df-48f7-91f2-780886f7f0ac.webp",
+      "bundled_media/wwe/17fd0f41-b31e-494f-890c-2a7fe9c9f420.webp",
+      "bundled_media/wwe/338f851c-5043-40a0-a3ca-490e0172668c.webp",
+      "bundled_media/wwe/36a7bb44-a746-457a-8476-03bb298eca72.webp",
+      "bundled_media/wwe/770d17f9-b106-42d1-b812-71fccdacff2f.webp",
+      "bundled_media/wwe/9dbb8fec-aa82-4d55-af58-590cc50c7076.webp",
+      "bundled_media/wwe/ae314187-21da-4250-b794-98df2028cdf7.webp"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "booker",
+      "choreographer",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Animation Universe",
+    "screenshots": [
+      "06-brief-03.jpg",
+      "21-production-03.jpg",
+      "75-graph-animation.jpg",
+      "86-approval-pending.jpg",
+      "87-approval-approved.jpg",
+      "88-approval-rejected.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/v0zWJa28nD7z2Z4MLWnM--4--1mlrl.jpg",
+      "bundled_media/hollywood/ashtonkutcherv7.jpg",
+      "bundled_media/hollywood/keanupikachu.jpg",
+      "bundled_media/hollywood/z7te0NwaUvUyU8wit615--1--rvldr.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "animation",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Nostalgia Cinema",
+    "screenshots": [
+      "07-brief-04.jpg",
+      "22-production-04.jpg",
+      "77-graph-nostalgia.jpg",
+      "93-reference-nostalgia-cinema.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/K1LcUbai2bkiLQfj38DP--2--5naou.jpg",
+      "bundled_media/hollywood/QvrNXYSMoksWJGRuW3nT--4--hvdgs.jpg",
+      "bundled_media/hollywood/9UyvTNnJbXNkY8pGpkiE--2--161mi.jpg",
+      "bundled_media/hollywood/VbLxTI7jjw8IwkDWJftq--3--9rgk7.jpg",
+      "bundled_media/hollywood/2D7mQlp9UBBDo6TKg6Ks--1--3vku0.jpg",
+      "bundled_media/hollywood/2J3ggEc81JfB0emaaLug--2--usm3q.jpg",
+      "bundled_media/hollywood/30CqmhucuUUA1bKpWCfr-1.jpg",
+      "bundled_media/hollywood/9IWfV8BdcBAwfdukWaa0--1--mkhai.jpg",
+      "bundled_media/hollywood/keanucrystal3.jpg",
+      "bundled_media/hollywood/mJjA7GKfKyyD8QzUSnBZ--1--74dq4.jpg",
+      "bundled_media/hollywood/obIHqpHA08jGUgMHh2Jf--3--tn0gq (1).jpg",
+      "bundled_media/hollywood/tomcruisetc3.jpg",
+      "bundled_media/hollywood/dwaynepyramid.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "nostalgia",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "GameVerse",
+    "screenshots": [
+      "08-brief-05.jpg",
+      "23-production-05.jpg",
+      "76-graph-gaming.jpg",
+      "94-reference-gameverse.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/vrXgtt7TIbgPX9EtFz9L--3--a532r.jpg",
+      "bundled_media/hollywood/46kcpKT4dmv3eSaNYab2--1--163jr (1).jpg",
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/kuGDyr1rVRmd2Ms85M82--1--1h6nx.jpg",
+      "bundled_media/hollywood/v0zWJa28nD7z2Z4MLWnM--4--1mlrl.jpg",
+      "bundled_media/hollywood/46kcpKT4dmv3eSaNYab2--3--itnh6.jpg",
+      "bundled_media/hollywood/5UdLmetjiHEtKDDWQXuM--2--s87pl.webp",
+      "bundled_media/hollywood/707agzvQfZ9W2HFBxfUO--1--s3nif.jpg",
+      "bundled_media/hollywood/HeY1r7Qm78SPgVaLb92u--wp6ln.jpg",
+      "bundled_media/hollywood/UUR7XhrmGvzJkBMpYxfb--2--okagb.jpg",
+      "bundled_media/hollywood/ZCDmKVFGUDD1jvsGBXny--1--xouu5.jpg",
+      "bundled_media/hollywood/ashtonkutcher4.jpg",
+      "bundled_media/hollywood/dwaynev3.jpg",
+      "bundled_media/hollywood/keanugrid.jpg",
+      "bundled_media/hollywood/rcdzeNALkqwbpkSQNi9Z--7--szudq.jpg",
+      "bundled_media/hollywood/tzkzFWhO7Ll86D6tIkrq--4--yyxgm.jpg",
+      "bundled_media/hollywood/xVORUqwBWdGQ8MBo92w5--2--w187t.jpg",
+      "bundled_media/wwe/a3ba8d64-b640-4b89-a3cf-f9e7c5e7bb51.webp",
+      "bundled_media/wwe/e9426499-939f-4b1d-9144-7e688a005f3b.webp",
+      "bundled_media/hollywood/dwaynev5.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "game",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Star in Your Movie",
+    "screenshots": [
+      "09-brief-06.jpg",
+      "24-production-06.jpg",
+      "78-graph-avatar.jpg",
+      "98-reference-star-in-your-movie.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/OnXylnIW2ffcYmgyav7J--1--yovsf.jpg",
+      "bundled_media/hollywood/VbLxTI7jjw8IwkDWJftq--3--9rgk7.jpg",
+      "bundled_media/hollywood/a6HThTqbgymQqEMY5eLO--1--3qfmc.jpg",
+      "bundled_media/hollywood/qjtlXpV5CzGMclaa3DWU--4--rdvn6 (1).jpg",
+      "bundled_media/hollywood/2J3ggEc81JfB0emaaLug--2--usm3q.jpg",
+      "bundled_media/hollywood/9cL7QHdN5XgRPXhgt76y--1--webzl.jpg",
+      "bundled_media/hollywood/H34gwpIwTKRpbRK5oIpT--3--76bx0.jpg",
+      "bundled_media/hollywood/ashtoncoralreef.jpg",
+      "bundled_media/hollywood/tomcruisetc3.jpg",
+      "bundled_media/hollywood/dwayne1(2).jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "avatar",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Memory Worlds",
+    "screenshots": [
+      "10-brief-07.jpg",
+      "25-production-07.jpg",
+      "68-lab-memory.jpg",
+      "79-graph-memory_worlds.jpg",
+      "84-graph-social.jpg",
+      "99-reference-memory-worlds.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/q7zqucPHM9otF9pditXe--1--4n76v.jpg",
+      "bundled_media/hollywood/KylhWghD9KgxvTMNERDl--9--9e4ud.jpg",
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/9IWfV8BdcBAwfdukWaa0--1--mkhai.jpg",
+      "bundled_media/hollywood/9UyvTNnJbXNkY8pGpkiE--1--kzb0i.jpg",
+      "bundled_media/hollywood/9cL7QHdN5XgRPXhgt76y--1--webzl.jpg",
+      "bundled_media/hollywood/CagC3aycxe148wNV21QJ--1--ure6c.jpg",
+      "bundled_media/hollywood/H34gwpIwTKRpbRK5oIpT--3--76bx0.jpg",
+      "bundled_media/hollywood/QKEbrjsLnAoIRUYOh4i3--2--l1sa9.jpg",
+      "bundled_media/hollywood/ashtoncoralreef.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "memories",
+      "nostalgia",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Crossover Worlds",
+    "screenshots": [
+      "11-brief-08.jpg",
+      "26-production-08.jpg",
+      "80-graph-retrieval.jpg",
+      "101-reference-crossover-worlds.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/CY0pO7SprcdXrYwp2KFt--8--m3vpo.jpg",
+      "bundled_media/hollywood/eWDI7eho1akWBRePz4cQ--4--kc1oz.jpg",
+      "bundled_media/hollywood/G2ETKp2pxxDaBAPuaFHl--3--sc6yr.jpg",
+      "bundled_media/hollywood/GNOhfo9ZYmvvA9xrzTkL--2--efebn.jpg",
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/w4BmFoUtegVPHAboePPg--4--wysqa.jpg",
+      "bundled_media/hollywood/gRgvfB3TwStZzT0D2vgJ--2--9j4sd.jpg",
+      "bundled_media/hollywood/55FLnwNvctmUgwAQ2ORB--1--a59z1 (1).jpg",
+      "bundled_media/hollywood/BqldEeNz1acs7xbQoV2E--1--vzfo3 (1).jpg",
+      "bundled_media/hollywood/HeY1r7Qm78SPgVaLb92u--wp6ln.jpg",
+      "bundled_media/hollywood/V4Ca8yNYOCcjcK4CcrU3--1--paj47.jpg",
+      "bundled_media/hollywood/ashtonkutcher4.jpg",
+      "bundled_media/hollywood/keaunpokemonv7.jpg",
+      "bundled_media/hollywood/mJjA7GKfKyyD8QzUSnBZ--1--74dq4.jpg",
+      "bundled_media/hollywood/xVORUqwBWdGQ8MBo92w5--2--w187t.jpg",
+      "bundled_media/hollywood/dwaynev5.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "game",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Alternate Endings",
+    "screenshots": [
+      "12-brief-09.jpg",
+      "27-production-09.jpg",
+      "65-lab-branches.jpg",
+      "83-graph-evaluation.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/mDj7eR1dQqHTGV7E52hF--1--o0vka.jpg",
+      "bundled_media/hollywood/DONU5sz1HZPrsxXygD9L--3--9q3sv.jpg",
+      "bundled_media/hollywood/55FLnwNvctmUgwAQ2ORB--1--a59z1 (1).jpg",
+      "bundled_media/hollywood/V4Ca8yNYOCcjcK4CcrU3--1--paj47.jpg",
+      "bundled_media/hollywood/obIHqpHA08jGUgMHh2Jf--3--tn0gq (1).jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Fantasy Sports",
+    "screenshots": [
+      "13-brief-10.jpg",
+      "28-production-10.jpg",
+      "102-reference-fantasy-sports.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/w4BmFoUtegVPHAboePPg--4--wysqa.jpg",
+      "bundled_media/wwe/e02486dc-d66b-4cca-b95f-1fba8287ee9e.webp",
+      "bundled_media/wwe/17fd0f41-b31e-494f-890c-2a7fe9c9f420.webp",
+      "bundled_media/wwe/338f851c-5043-40a0-a3ca-490e0172668c.webp",
+      "bundled_media/wwe/4b8eade4-a9e0-4c6e-b48e-10937309a3fb.webp",
+      "bundled_media/wwe/a3ba8d64-b640-4b89-a3cf-f9e7c5e7bb51.webp",
+      "bundled_media/wwe/e9426499-939f-4b1d-9144-7e688a005f3b.webp"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "booker",
+      "choreographer",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Custom Video Studio",
+    "screenshots": [
+      "14-brief-11.jpg",
+      "29-production-11.jpg",
+      "81-graph-production.jpg",
+      "103-reference-custom-video-studio.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/v0zWJa28nD7z2Z4MLWnM--4--1mlrl.jpg",
+      "bundled_media/hollywood/9cL7QHdN5XgRPXhgt76y--1--webzl.jpg",
+      "bundled_media/hollywood/H34gwpIwTKRpbRK5oIpT--3--76bx0.jpg",
+      "bundled_media/hollywood/ashtoncoralreef.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Fan-to-Film",
+    "screenshots": [
+      "15-brief-12.jpg",
+      "30-production-12.jpg",
+      "82-graph-collaboration.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/G2ETKp2pxxDaBAPuaFHl--3--sc6yr.jpg",
+      "bundled_media/hollywood/v0zWJa28nD7z2Z4MLWnM--4--1mlrl.jpg",
+      "bundled_media/hollywood/CagC3aycxe148wNV21QJ--1--ure6c.jpg",
+      "bundled_media/hollywood/UUR7XhrmGvzJkBMpYxfb--2--okagb.jpg",
+      "bundled_media/hollywood/ayHJzxBXX0znXK9ytgUd--3--e92pd.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Social distribution",
+    "screenshots": [
+      "54-social-integrations.jpg",
+      "55-share-facebook.jpg",
+      "56-share-youtube.jpg"
+    ],
+    "references": [],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Watch parties",
+    "screenshots": [
+      "44-rooms.jpg",
+      "45-watch-montage.jpg",
+      "46-watch-storyboard.jpg",
+      "57-watch-party-sharing.jpg",
+      "58-watch-party-whatsapp.jpg"
+    ],
+    "references": [],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Creature Adventures",
+    "screenshots": [
+      "61-lab-creatures.jpg",
+      "96-reference-creature-adventures.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/ashtonkutcherv7.jpg",
+      "bundled_media/hollywood/keanupikachu.jpg",
+      "bundled_media/hollywood/keaunpokemonv7.jpg",
+      "bundled_media/hollywood/tomcruisepokemonv21.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "animation",
+      "game",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Fantasy Worlds",
+    "screenshots": [
+      "62-lab-fantasy.jpg",
+      "95-reference-fantasy-worlds.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/H34gwpIwTKRpbRK5oIpT--4--4mpon.jpg",
+      "bundled_media/hollywood/9IWfV8BdcBAwfdukWaa0--1--mkhai.jpg",
+      "bundled_media/hollywood/BqldEeNz1acs7xbQoV2E--1--vzfo3 (1).jpg",
+      "bundled_media/hollywood/QKEbrjsLnAoIRUYOh4i3--2--l1sa9.jpg",
+      "bundled_media/hollywood/mJjA7GKfKyyD8QzUSnBZ--1--74dq4.jpg",
+      "bundled_media/hollywood/z7te0NwaUvUyU8wit615--1--rvldr.jpg",
+      "bundled_media/hollywood/dwayne3(1).jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "animation",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Arcade Quest",
+    "screenshots": [
+      "63-lab-arcade.jpg",
+      "100-reference-arcade-quest.jpg"
+    ],
+    "references": [
+      "bundled_media/hollywood/LwetbdJHcpTPRUj32Tio--3--9ndmd.jpg",
+      "bundled_media/hollywood/v0zWJa28nD7z2Z4MLWnM--4--1mlrl.jpg",
+      "bundled_media/hollywood/dwaynev3.jpg",
+      "bundled_media/hollywood/keanugrid.jpg",
+      "bundled_media/hollywood/rcdzeNALkqwbpkSQNi9Z--7--szudq.jpg",
+      "bundled_media/wwe/4b8eade4-a9e0-4c6e-b48e-10937309a3fb.webp",
+      "bundled_media/hollywood/dwaynev5.jpg"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "game",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Tournament Lab",
+    "screenshots": [
+      "64-lab-tournament.jpg"
+    ],
+    "references": [
+      "bundled_media/wwe/0ed08b57-d299-4912-8fa4-b502292fa4cd.webp",
+      "bundled_media/wwe/10ef527a-56df-48f7-91f2-780886f7f0ac.webp",
+      "bundled_media/wwe/36a7bb44-a746-457a-8476-03bb298eca72.webp",
+      "bundled_media/wwe/9dbb8fec-aa82-4d55-af58-590cc50c7076.webp",
+      "bundled_media/wwe/ae314187-21da-4250-b794-98df2028cdf7.webp"
+    ],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "booker",
+      "choreographer",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Episode Studio",
+    "screenshots": [
+      "66-lab-episodes.jpg"
+    ],
+    "references": [],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "nostalgia",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  },
+  {
+    "feature": "Trailer Studio",
+    "screenshots": [
+      "67-lab-trailers.jpg"
+    ],
+    "references": [],
+    "agent_route": [
+      "retrieval",
+      "casting",
+      "hollywood",
+      "writer",
+      "cinematography",
+      "voice",
+      "music",
+      "continuity",
+      "editing",
+      "collaboration",
+      "audience",
+      "spatial",
+      "social",
+      "evaluation",
+      "rights",
+      "rendering"
+    ],
+    "runtime": "v8/agents/supervisor.py"
+  }
+]

@@ -1,0 +1,446 @@
+[
+  {
+    "file": "01-discover.jpg",
+    "description": "Discover landing and workspace metrics"
+  },
+  {
+    "file": "02-universes.jpg",
+    "description": "Twelve entertainment universes"
+  },
+  {
+    "file": "03-community.jpg",
+    "description": "Published sample productions"
+  },
+  {
+    "file": "04-brief-01.jpg",
+    "description": "Creation brief: Hollywood Studio"
+  },
+  {
+    "file": "05-brief-02.jpg",
+    "description": "Creation brief: Dream Wrestling"
+  },
+  {
+    "file": "06-brief-03.jpg",
+    "description": "Creation brief: Animation Universe"
+  },
+  {
+    "file": "07-brief-04.jpg",
+    "description": "Creation brief: Nostalgia Cinema"
+  },
+  {
+    "file": "08-brief-05.jpg",
+    "description": "Creation brief: GameVerse"
+  },
+  {
+    "file": "09-brief-06.jpg",
+    "description": "Creation brief: Star in Your Movie"
+  },
+  {
+    "file": "10-brief-07.jpg",
+    "description": "Creation brief: Memory Worlds"
+  },
+  {
+    "file": "11-brief-08.jpg",
+    "description": "Creation brief: Crossover Worlds"
+  },
+  {
+    "file": "12-brief-09.jpg",
+    "description": "Creation brief: Alternate Endings"
+  },
+  {
+    "file": "13-brief-10.jpg",
+    "description": "Creation brief: Fantasy Sports"
+  },
+  {
+    "file": "14-brief-11.jpg",
+    "description": "Creation brief: Custom Video Studio"
+  },
+  {
+    "file": "15-brief-12.jpg",
+    "description": "Creation brief: Fan-to-Film"
+  },
+  {
+    "file": "16-media-import.jpg",
+    "description": "Google Photos sources and media import"
+  },
+  {
+    "file": "17-media-annotations.jpg",
+    "description": "Custom assets and collaborative annotations"
+  },
+  {
+    "file": "18-production-library.jpg",
+    "description": "Production library with sample projects"
+  },
+  {
+    "file": "19-production-01.jpg",
+    "description": "Production control and agent trace: The Atlas Protocol"
+  },
+  {
+    "file": "20-production-02.jpg",
+    "description": "Production control and agent trace: Clash of Titans"
+  },
+  {
+    "file": "21-production-03.jpg",
+    "description": "Production control and agent trace: Lantern Kingdom"
+  },
+  {
+    "file": "22-production-04.jpg",
+    "description": "Production control and agent trace: Midnight on Sunset"
+  },
+  {
+    "file": "23-production-05.jpg",
+    "description": "Production control and agent trace: Velocity Rift"
+  },
+  {
+    "file": "24-production-06.jpg",
+    "description": "Production control and agent trace: Beyond the Horizon"
+  },
+  {
+    "file": "25-production-07.jpg",
+    "description": "Production control and agent trace: Summer of Tomorrow"
+  },
+  {
+    "file": "26-production-08.jpg",
+    "description": "Production control and agent trace: Seven Gates"
+  },
+  {
+    "file": "27-production-09.jpg",
+    "description": "Production control and agent trace: Second Choice"
+  },
+  {
+    "file": "28-production-10.jpg",
+    "description": "Production control and agent trace: Final at Aurora"
+  },
+  {
+    "file": "29-production-11.jpg",
+    "description": "Production control and agent trace: Postcards from Aurora"
+  },
+  {
+    "file": "30-production-12.jpg",
+    "description": "Production control and agent trace: City Above Clouds"
+  },
+  {
+    "file": "31-casting-01.jpg",
+    "description": "Casting workspace: The Atlas Protocol"
+  },
+  {
+    "file": "32-casting-02.jpg",
+    "description": "Casting workspace: Clash of Titans"
+  },
+  {
+    "file": "33-casting-03.jpg",
+    "description": "Casting workspace: Lantern Kingdom"
+  },
+  {
+    "file": "34-casting-04.jpg",
+    "description": "Casting workspace: Midnight on Sunset"
+  },
+  {
+    "file": "35-casting-05.jpg",
+    "description": "Casting workspace: Velocity Rift"
+  },
+  {
+    "file": "36-timeline-01.jpg",
+    "description": "Timeline workspace: The Atlas Protocol"
+  },
+  {
+    "file": "37-timeline-05.jpg",
+    "description": "Timeline workspace: Velocity Rift"
+  },
+  {
+    "file": "38-timeline-11.jpg",
+    "description": "Timeline workspace: Postcards from Aurora"
+  },
+  {
+    "file": "39-review-01.jpg",
+    "description": "Review workspace: The Atlas Protocol"
+  },
+  {
+    "file": "40-review-02.jpg",
+    "description": "Review workspace: Clash of Titans"
+  },
+  {
+    "file": "41-review-03.jpg",
+    "description": "Review workspace: Lantern Kingdom"
+  },
+  {
+    "file": "42-distribution-01.jpg",
+    "description": "Distribution workspace: The Atlas Protocol"
+  },
+  {
+    "file": "43-distribution-02.jpg",
+    "description": "Distribution workspace: Clash of Titans"
+  },
+  {
+    "file": "44-rooms.jpg",
+    "description": "Watch-party directory"
+  },
+  {
+    "file": "45-watch-montage.jpg",
+    "description": "Shared local montage and party chat"
+  },
+  {
+    "file": "46-watch-storyboard.jpg",
+    "description": "Shared storyboard and group review"
+  },
+  {
+    "file": "47-immersive.jpg",
+    "description": "Fullscreen and WebXR theatre settings"
+  },
+  {
+    "file": "48-cinema-player.jpg",
+    "description": "Rendered local montage in cinema player"
+  },
+  {
+    "file": "49-governance.jpg",
+    "description": "Integration status and audit trail"
+  },
+  {
+    "file": "50-rights-hold.jpg",
+    "description": "Private production held by rights gate"
+  },
+  {
+    "file": "51-mobile-discover.jpg",
+    "description": "Responsive mobile discovery"
+  },
+  {
+    "file": "52-mobile-create.jpg",
+    "description": "Responsive mobile creation"
+  },
+  {
+    "file": "53-agent-memory.jpg",
+    "description": "Six-layer persistent memory controls"
+  },
+  {
+    "file": "54-social-integrations.jpg",
+    "description": "Platform-specific social sharing and approval"
+  },
+  {
+    "file": "55-share-facebook.jpg",
+    "description": "Facebook composer preparation with explicit approval"
+  },
+  {
+    "file": "56-share-youtube.jpg",
+    "description": "YouTube Studio publication preparation"
+  },
+  {
+    "file": "57-watch-party-sharing.jpg",
+    "description": "Media-rich watch party with invitation, chat and social destinations"
+  },
+  {
+    "file": "58-watch-party-whatsapp.jpg",
+    "description": "WhatsApp watch-party invitation ready for approval"
+  },
+  {
+    "file": "59-adventure-lab.jpg",
+    "description": "Adventure Lab: eight creative experiences"
+  },
+  {
+    "file": "60-adventure-catalog.jpg",
+    "description": "Additional experience cards"
+  },
+  {
+    "file": "61-lab-creatures.jpg",
+    "description": "Adventure Lab: creatures with curated media and selectable storyline"
+  },
+  {
+    "file": "62-lab-fantasy.jpg",
+    "description": "Adventure Lab: fantasy with curated media and selectable storyline"
+  },
+  {
+    "file": "63-lab-arcade.jpg",
+    "description": "Adventure Lab: arcade with curated media and selectable storyline"
+  },
+  {
+    "file": "64-lab-tournament.jpg",
+    "description": "Adventure Lab: tournament with curated media and selectable storyline"
+  },
+  {
+    "file": "65-lab-branches.jpg",
+    "description": "Adventure Lab: branches with curated media and selectable storyline"
+  },
+  {
+    "file": "66-lab-episodes.jpg",
+    "description": "Adventure Lab: episodes with curated media and selectable storyline"
+  },
+  {
+    "file": "67-lab-trailers.jpg",
+    "description": "Adventure Lab: trailers with curated media and selectable storyline"
+  },
+  {
+    "file": "68-lab-memory.jpg",
+    "description": "Adventure Lab: memory with curated media and selectable storyline"
+  },
+  {
+    "file": "69-arcade-selected.jpg",
+    "description": "Arcade quest alternate storyline and selected references"
+  },
+  {
+    "file": "70-lab-to-create.jpg",
+    "description": "Adventure brief transferred to the production creation studio"
+  },
+  {
+    "file": "71-mobile-adventures.jpg",
+    "description": "Responsive Adventure Lab on mobile"
+  },
+  {
+    "file": "72-agent-studio.jpg",
+    "description": "Domain graph explorer and artwork"
+  },
+  {
+    "file": "73-graph-cinema.jpg",
+    "description": "Domain conditional graph: cinema"
+  },
+  {
+    "file": "74-graph-wrestling.jpg",
+    "description": "Domain conditional graph: wrestling"
+  },
+  {
+    "file": "75-graph-animation.jpg",
+    "description": "Domain conditional graph: animation"
+  },
+  {
+    "file": "76-graph-gaming.jpg",
+    "description": "Domain conditional graph: gaming"
+  },
+  {
+    "file": "77-graph-nostalgia.jpg",
+    "description": "Domain conditional graph: nostalgia"
+  },
+  {
+    "file": "78-graph-avatar.jpg",
+    "description": "Domain conditional graph: avatar"
+  },
+  {
+    "file": "79-graph-memory_worlds.jpg",
+    "description": "Domain conditional graph: memory_worlds"
+  },
+  {
+    "file": "80-graph-retrieval.jpg",
+    "description": "Domain conditional graph: retrieval"
+  },
+  {
+    "file": "81-graph-production.jpg",
+    "description": "Domain conditional graph: production"
+  },
+  {
+    "file": "82-graph-collaboration.jpg",
+    "description": "Domain conditional graph: collaboration"
+  },
+  {
+    "file": "83-graph-evaluation.jpg",
+    "description": "Domain conditional graph: evaluation"
+  },
+  {
+    "file": "84-graph-social.jpg",
+    "description": "Domain conditional graph: social"
+  },
+  {
+    "file": "85-graph-rendering.jpg",
+    "description": "Domain conditional graph: rendering"
+  },
+  {
+    "file": "86-approval-pending.jpg",
+    "description": "Checkpoint approval: pending"
+  },
+  {
+    "file": "87-approval-approved.jpg",
+    "description": "Checkpoint approval: approved"
+  },
+  {
+    "file": "88-approval-rejected.jpg",
+    "description": "Checkpoint approval: rejected"
+  },
+  {
+    "file": "89-watch-party-telegram.jpg",
+    "description": "Telegram watch-party invitation preview"
+  },
+  {
+    "file": "90-mobile-agent-studio.jpg",
+    "description": "Responsive orchestration explorer"
+  },
+  {
+    "file": "91-reference-collections.jpg",
+    "description": "Curated theme boards and selectable reference artwork"
+  },
+  {
+    "file": "92-reference-hollywood-studio.jpg",
+    "description": "Curated reference board: Hollywood Studio"
+  },
+  {
+    "file": "93-reference-nostalgia-cinema.jpg",
+    "description": "Curated reference board: Nostalgia Cinema"
+  },
+  {
+    "file": "94-reference-gameverse.jpg",
+    "description": "Curated reference board: GameVerse"
+  },
+  {
+    "file": "95-reference-fantasy-worlds.jpg",
+    "description": "Curated reference board: Fantasy Worlds"
+  },
+  {
+    "file": "96-reference-creature-adventures.jpg",
+    "description": "Curated reference board: Creature Adventures"
+  },
+  {
+    "file": "97-reference-dream-wrestling.jpg",
+    "description": "Curated reference board: Dream Wrestling"
+  },
+  {
+    "file": "98-reference-star-in-your-movie.jpg",
+    "description": "Curated reference board: Star in Your Movie"
+  },
+  {
+    "file": "99-reference-memory-worlds.jpg",
+    "description": "Curated reference board: Memory Worlds"
+  },
+  {
+    "file": "100-reference-arcade-quest.jpg",
+    "description": "Curated reference board: Arcade Quest"
+  },
+  {
+    "file": "101-reference-crossover-worlds.jpg",
+    "description": "Curated reference board: Crossover Worlds"
+  },
+  {
+    "file": "102-reference-fantasy-sports.jpg",
+    "description": "Curated reference board: Fantasy Sports"
+  },
+  {
+    "file": "103-reference-custom-video-studio.jpg",
+    "description": "Curated reference board: Custom Video Studio"
+  },
+  {
+    "file": "104-reference-selected.jpg",
+    "description": "Selected adventure reference ready for creative brief"
+  },
+  {
+    "file": "105-reference-to-brief.jpg",
+    "description": "Theme and chosen reference carried into creation studio"
+  },
+  {
+    "file": "106-share-x.jpg",
+    "description": "X distribution composer preparation"
+  },
+  {
+    "file": "107-share-instagram.jpg",
+    "description": "Instagram distribution composer preparation"
+  },
+  {
+    "file": "108-share-discord.jpg",
+    "description": "Discord distribution composer preparation"
+  },
+  {
+    "file": "109-share-reddit.jpg",
+    "description": "Reddit distribution composer preparation"
+  },
+  {
+    "file": "110-share-linkedin.jpg",
+    "description": "LinkedIn distribution composer preparation"
+  },
+  {
+    "file": "111-mobile-reference-boards.jpg",
+    "description": "Responsive themed reference board"
+  }
+]

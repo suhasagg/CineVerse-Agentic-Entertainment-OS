@@ -1,0 +1,29 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad=.35,nodesep=.26,ranksep=.38,fontname="Arial",label="CINEVERSE  /  PRODUCTION ORCHESTRATION",labelloc=t,fontsize=23,fontcolor="#19334a"];
+ node [shape=box,style="rounded,filled",fillcolor="#eef6ff",color="#2776c4",fontname="Arial",fontsize=12,margin=".18,.13",fontcolor="#17354b"];
+ edge [color="#57738b",fontname="Arial",fontsize=10,fontcolor="#324d60",arrowsize=.7];
+ ui [label="Creator workspace • Adventure Lab • Media vault",fillcolor="#fff2c7",color="#ce991c"];
+ api [label="Workspace API / bounded production jobs"];
+ sup [label="Master Supervisor
+intake → retrieval → Command(goto=domain)",fillcolor="#d92320",fontcolor=white,color="#d92320"];
+ domain [label="7 creative domain graphs
+Cinema • Wrestling • Animation • Gaming
+Nostalgia • Avatar • Memory worlds",fillcolor="#e8f6ea",color="#279546"];
+ craft [label="Production craft / screenwriter
+Send() → fan-out",fillcolor="#dceeff"];
+ camera [label="Cinematography"]; voice [label="Voice"]; music [label="Music"]; {rank=same;camera;voice;music;}
+ edit [label="Fan-in: continuity → editing"];
+ review [label="Collaboration + audience → quality evaluation",fillcolor="#fff2c7",color="#ce991c"];
+ repair [label="Targeted repair
+max 2 attempts",fillcolor="#fff0df",color="#d68b2c"];
+ gate [label="Rights gate → social / spatial draft → preview",fillcolor="#e8f6ea",color="#279546"];
+ approval [label="Conditional checkpoint approval
+interrupt() / Command(resume=...)",fillcolor="#d92320",color="#d92320",fontcolor=white];
+ render [label="Rendering contract or policy hold"];
+ output [label="Explicit render request → FFmpeg / optional provider
+Discovery • share composers • watch parties",fillcolor="#e8f6ea",color="#279546"];
+ mem [label="6-layer memory
+SQLite / PostgreSQL
+Checkpoint store",shape=cylinder,fillcolor="#f0f5f7",color="#6c8899"];
+ ui->api->sup->domain->craft;craft->camera;craft->voice;craft->music;camera->edit;voice->edit;music->edit;edit->review;review->repair[label="repair"];repair->review[label="recheck",constraint=false];review->gate[label="pass / hold"];gate->approval->render->output;sup->mem[dir=both,style=dashed];review->mem[style=dashed,constraint=false];approval->mem[style=dashed,constraint=false];{rank=same;sup;mem;}
+}

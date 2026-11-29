@@ -481,7 +481,7 @@ The two custom media sources are configured in the CineVerse media vault:
 
 - [Hollywood dataset 01](https://photos.app.goo.gl/GY9AzU1WNC2EwTWQ6)
 - [WWE dataset 02](https://photos.app.goo.gl/NdNDfB9NjzSBgWAo9)
-- [Game Worlds](https://photos.app.goo.gl/zX578hu6vGg63nkQ7)
+- [Game Worlds 03](https://photos.app.goo.gl/zX578hu6vGg63nkQ7)
   
 #### Copyright and Media Usage Disclaimer
 

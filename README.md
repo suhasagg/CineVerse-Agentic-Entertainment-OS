@@ -127,8 +127,23 @@ CineVerse/
 └── docs/                   # Architecture, product, API, gallery and provenance
 ```
 
-## Implementation and deployment status
-This is a production-oriented single trusted workspace. Native LangGraph execution, optional PostgreSQL/pgvector, paid generation and external OAuth publishing require validation in a configured environment; the local compatibility path and API were tested. Voice, music, avatar and spatial specialists produce plans, de-aging or native stereoscopic video. No public streaming service or licensed character marketplace is deployed. Do not redistribute the bundled private reference art without rights. See [deployment](docs/DEPLOYMENT.md), [media provenance](docs/MEDIA_DATASETS.md) and [verification](docs/VERIFICATION.md).
+## Implementation and Deployment Status
+
+CineVerse is a production-oriented agentic entertainment platform designed for a single trusted workspace. Native LangGraph execution, optional PostgreSQL/pgvector integration, commercial media generation and external OAuth publishing require validation in a configured environment. The local execution path and application APIs have been tested. Voice, music, avatar, de-aging and spatial cinema specialists provide creative planning and orchestration capabilities. No public streaming service or licensed character marketplace is currently deployed.
+
+## Copyright, Character Likeness and AI Training Disclaimer
+
+CineVerse is an independent AI engineering and creative entertainment project developed to demonstrate hierarchical multi-agent orchestration, generative storytelling, personalised entertainment and immersive cinematic experiences.
+
+**No copyrighted images, proprietary character datasets, celebrity likenesses or franchise-specific media have been used to train or fine-tune any AI model as part of the CineVerse project. No custom celebrity or copyrighted character models have been trained.** Reference artwork is used solely for visual demonstration, contextual retrieval, creative planning and application feature illustration, not model-weight training.
+
+All third-party characters, celebrity likenesses, trademarks, franchise names and intellectual property remain subject to the rights of their respective owners. CineVerse is not affiliated with, endorsed by, sponsored by or officially associated with any depicted celebrity, entertainment studio, gaming company or media franchise.
+
+The inclusion of reference artwork does not imply ownership, licensing or permission for commercial exploitation. Users must obtain appropriate intellectual property permissions and applicable consent before generating, publishing, distributing or monetising content involving protected characters or individual likenesses. Bundled reference artwork must not be redistributed without the necessary rights.
+
+External AI models and generation providers remain subject to their respective licensing terms, training practices, usage restrictions and content policies.
+
+See [Deployment Guide](docs/DEPLOYMENT.md), [Media Provenance](docs/MEDIA_DATASETS.md) and [Implementation Verification](docs/VERIFICATION.md) for additional details.
 
 
 ### Discovery & community

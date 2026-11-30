@@ -162,14 +162,6 @@ CINEVERSE_REQUIRE_LANGGRAPH=1 python app.py
 
 Open `http://127.0.0.1:8000`. Install FFmpeg for montage and set model/provider credentials using the variables in `.env.example`. For Windows PowerShell set `$env:CINEVERSE_REQUIRE_LANGGRAPH="1"` before running Python. For a local credential-free preview, use `CINEVERSE_REQUIRE_LANGGRAPH=0` and leave API keys unset. The Dockerfile requires native orchestration; optional PostgreSQL Compose is documented separately.
 
-```bash
-python -m unittest discover -s tests -v
-pip install -r requirements-dev.txt
-python tools/capture_gallery.py
-```
-
-The screenshot script requires Chromium and FFmpeg. It runs a disposable local API workspace, then captures the actual UI using a snapshot of API data. See [verification](docs/VERIFICATION.md) for the scope of tested behavior.
-
 ## Repository layout
 
 ```text

@@ -487,3 +487,106 @@ The inclusion of reference media does not constitute a copyright licence or gran
 
 For commercial deployment, only original, appropriately licensed or explicitly authorised media assets should be used.
 
+## Meta / Facebook engineering — repository-specific visual gallery
+
+**Social cinematic creation, collaboration and approved sharing.** Reuse app.py, agents.supervisor.run_graph, agents/domains/production.py, collaboration.py, social.py, rendering.py and deterministic rights/approval controls. Current trusted single workspace is not multi-tenant authorization. Proposed Meta-related sharing is manual or limited to approved owned business accounts.
+
+Independent proposed adaptations; no live Meta integration, official affiliation, internal architecture or measured outcomes claimed. Validate API version, app review, permissions and platform terms before implementing.
+
+### 01. Social creative production graph
+
+![CineVerse-Agentic-Entertainment-OS: Social creative production graph](docs/graphics/meta-facebook/01-social-creative-production-graph.svg)
+
+**Concept and step-by-step workflow:** Direct story and characters with authorized references, then writer produces shot contracts; specialist branches propose cinematography and audio and join at continuity review.
+
+**Diagram reading guide:** Story brief → Character and world graph; Character and world graph → Writer; Writer → Cinematography; Writer → Voice and music; Cinematography → Continuity review; Voice and music → Continuity review. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse native production domain Send fan-out, disjoint output keys and barrier join; add a social export target to output metadata, not a new rendering provider.
+
+**Expected outputs, failure handling and validation:** Missing branch or rights violation holds export; no fabricated celebrity likeness permission.
+
+### 02. Reels and Stories format adaptation
+
+![CineVerse-Agentic-Entertainment-OS: Reels and Stories format adaptation](docs/graphics/meta-facebook/02-reels-and-stories-format-adaptation.svg)
+
+**Concept and step-by-step workflow:** Adapt reviewed story plan to vertical framing and caption concept, preserving continuity and explicit rights. Do not claim video rendering or publishing occurs.
+
+**Diagram reading guide:** Reviewed master story → Vertical shot framing; Reviewed master story → Short caption draft; Vertical shot framing → Rights and continuity check; Short caption draft → Rights and continuity check. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse agents/domains/social.py spatial format and captions; add explicit export profiles verified against current platform specs before real use.
+
+**Expected outputs, failure handling and validation:** Check crop boundaries, text and licensed audio; fail closed when permissions unclear.
+
+### 03. Collaboration feedback lifecycle
+
+![CineVerse-Agentic-Entertainment-OS: Collaboration feedback lifecycle](docs/graphics/meta-facebook/03-collaboration-feedback-lifecycle.svg)
+
+**Concept and step-by-step workflow:** Only invited collaborators see shared project; feedback is recorded by revision, changes trigger bounded repair and review before export.
+
+**Diagram reading guide:** Private draft → Invite by explicit link → Collect authorized feedback → Revise story → Review ready. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse collaboration domain feedback and changes-requested branch; implement real multi-user identity, roles and link expiry before deploying shared sessions.
+
+**Expected outputs, failure handling and validation:** Current workspace is trusted single-user; test revoked invite and unauthorized revision access.
+
+### 04. Likeness and reference provenance graph
+
+![CineVerse-Agentic-Entertainment-OS: Likeness and reference provenance graph](docs/graphics/meta-facebook/04-likeness-and-reference-provenance-graph.svg)
+
+**Concept and step-by-step workflow:** Evaluate supplied reference consent and permitted use, choose authorized likeness or original alternative, preserve source restrictions before export.
+
+**Diagram reading guide:** Project character → Authorized reference; Authorized reference → Consent record; Project character → Original character; Consent record → Usage restriction; Usage restriction → Export decision. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse avatar, retrieval, nostalgia and creative rights functions; add channel-specific review evidence. No default right to celebrity/third-party likeness.
+
+**Expected outputs, failure handling and validation:** Missing or expired authorization switches to safe original/text-only treatment or holds export.
+
+### 05. Shared premiere experience concept
+
+![CineVerse-Agentic-Entertainment-OS: Shared premiere experience concept](docs/graphics/meta-facebook/05-shared-premiere-experience-concept.svg)
+
+**Concept and step-by-step workflow:** Prepare a session with user-selected invitees, separate viewing and comments from publication, and record consented reactions only.
+
+**Diagram reading guide:** Reviewed private project → Select invitees → Create scoped session → Watch and react → Private feedback. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse collaboration and premiere UI concepts; implement access-controlled session service and synchronized playback if actually needed.
+
+**Expected outputs, failure handling and validation:** No scraping Facebook friends or automatic invitation; test session expiry and removal.
+
+### 06. Manual social composer handoff
+
+![CineVerse-Agentic-Entertainment-OS: Manual social composer handoff](docs/graphics/meta-facebook/06-manual-social-composer-handoff.svg)
+
+**Concept and step-by-step workflow:** Prepare approved asset references and caption, show exact destination/content and let user manually share or use separately approved owned-account adapter.
+
+**Diagram reading guide:** Export-ready contract → Rights check → Preview caption and media → User confirms destination → Manual composer. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse social.py private draft/composer preparation and rendering.py hold/prepare behavior; no autonomous provider submission.
+
+**Expected outputs, failure handling and validation:** No automatic Facebook/Instagram posts or impersonation; changed media requires new review.
+
+### 07. Media evidence and repair loop
+
+![CineVerse-Agentic-Entertainment-OS: Media evidence and repair loop](docs/graphics/meta-facebook/07-media-evidence-and-repair-loop.svg)
+
+**Concept and step-by-step workflow:** Validate required shot fields and continuity, apply at most documented repair attempts, recheck rights and hold failures.
+
+**Diagram reading guide:** Generated story plan → Check shot structure; Generated story plan → Check continuity and rights; Check shot structure → Bounded repair or fail; Check continuity and rights → Bounded repair or fail. Arrows indicate proposed processing or dependency relationships, not proof of causality.
+
+**How to adapt the current repository:** Reuse agents/specialist.py validation and evaluation domain; introduce social export checks without overriding deterministic restrictions.
+
+**Expected outputs, failure handling and validation:** Test malformed output, continuity mismatch and missing consent; no claimed rendered video success.
+
+### 08. Social export verification
+
+![CineVerse-Agentic-Entertainment-OS: Social export verification](docs/graphics/meta-facebook/08-social-export-verification.svg)
+
+**Concept and step-by-step workflow:** Use synthetic stories and authorized reference fixtures, test graph scheduling, bounded repairs and no unauthorized publish.
+
+**Diagram reading guide:** Independent dimensions: Rights evidence; Original character fallback; Continuity join; Caption consistency; Private session access; Manual approval. No measured values are implied.
+
+**How to adapt the current repository:** Extend current domain tests and add proposed collaboration access/export validation before live deployment.
+
+**Expected outputs, failure handling and validation:** No internal Meta APIs, actual social integration or official entertainment product claim.
+
+Official references: [Meta developer docs](https://developers.facebook.com/docs/) · [Graph API](https://developers.facebook.com/docs/graph-api/overview/) · [WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview).

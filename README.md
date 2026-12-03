@@ -590,3 +590,83 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 **Expected outputs, failure handling and validation:** No internal Meta APIs, actual social integration or official entertainment product claim.
 
 Official references: [Meta developer docs](https://developers.facebook.com/docs/) · [Graph API](https://developers.facebook.com/docs/graph-api/overview/) · [WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/overview).
+
+## Netflix engineering — repository-specific visual gallery
+
+**Studio production orchestration and media continuity.** Reuse supervisor, production domain Send fan-out, specialist validation, rights/approval and six memory layers. Current trusted workspace is not a public streaming platform.
+
+These are independent proposed adaptations informed by public engineering writing, not internal Netflix architectures, private data access, deployed integrations or measured results. All examples use fictional or appropriately licensed data.
+
+### 01. Studio preproduction task graph
+
+![CineVerse-Agentic-Entertainment-OS: Studio preproduction task graph](docs/graphics/netflix/01-studio-preproduction-task-graph.svg)
+
+**Concept and step-by-step architecture:** Translate approved story into structured scene and shot contracts; dispatch visual and audio planning independently, join required results and verify continuity before production.
+
+**Diagram reading guide:** Story brief → Script and world; Script and world → Shot planning; Script and world → Audio and design; Shot planning → Continuity review; Audio and design → Continuity review; Continuity review → Approved production plan. Arrows show proposed processing dependencies; the workflow explains conditions and joins.
+
+**How to adapt the current repository:** Reuse agents.supervisor.run_graph and production domain specialists, disjoint state keys and barrier join. Add versioned scene/shot IDs and explicit production deliverable schema.
+
+**Expected outputs, failure handling and validation:** Missing required role or rights evidence holds output; no claim of rendered footage.
+
+### 02. Camera asset ingest and integrity
+
+![CineVerse-Agentic-Entertainment-OS: Camera asset ingest and integrity](docs/graphics/netflix/02-camera-asset-ingest-and-integrity.svg)
+
+**Concept and step-by-step architecture:** Validate source permission, checksum and media metadata before accepting asset. Preserve originals and derive metadata without changing original bytes.
+
+**Diagram reading guide:** Authorized media → Manifest and hash; Manifest and hash → Technical metadata; Technical metadata → Private vault; Private vault → Versioned asset record. Arrows show proposed processing dependencies; the workflow explains conditions and joins.
+
+**How to adapt the current repository:** Reuse existing media vault and ingestion controls; add media manifest, checksum verification and optional probe adapter for supported camera formats. Keep local fixtures.
+
+**Expected outputs, failure handling and validation:** Reject altered bytes, partial upload and unsupported format; verify staged ingest before publication.
+
+### 03. VFX shot review lifecycle
+
+![CineVerse-Agentic-Entertainment-OS: VFX shot review lifecycle](docs/graphics/netflix/03-vfx-shot-review-lifecycle.svg)
+
+**Concept and step-by-step architecture:** Track shot revision, reviewer notes and explicit acceptance. Revision branch produces new version and returns to review; approval applies only to exact master digest.
+
+**Diagram reading guide:** Shot version → Render proposal; Render proposal → Editorial review; Editorial review → Requested revision; Editorial review → Approved master. Arrows show proposed processing dependencies; the workflow explains conditions and joins.
+
+**How to adapt the current repository:** Reuse collaboration domain change-request branch and rendering hold/prepare behavior; introduce shot-level version and review records rather than mark model output final.
+
+**Expected outputs, failure handling and validation:** Test stale feedback, changed media and unapproved export; actual render service requires implementation.
+
+### 04. Media continuity evidence graph
+
+![CineVerse-Agentic-Entertainment-OS: Media continuity evidence graph](docs/graphics/netflix/04-media-continuity-evidence-graph.svg)
+
+**Concept and step-by-step architecture:** Map scene and shot evidence to character/prop/location constraints, compare with preceding shots and flag discontinuities for human review.
+
+**Diagram reading guide:** Scene → Character wardrobe; Scene → Prop and location; Scene → Prior shot; Character wardrobe → Continuity verdict; Prop and location → Continuity verdict; Prior shot → Continuity verdict. Arrows show proposed processing dependencies; the workflow explains conditions and joins.
+
+**How to adapt the current repository:** Reuse specialist evaluator and story memory; add explicit continuity graph and evidence references to structured shot contracts.
+
+**Expected outputs, failure handling and validation:** Test contradicting wardrobe, missing reference and bounded repairs; no generated visual quality guaranteed.
+
+### 05. Localization and accessibility planning
+
+![CineVerse-Agentic-Entertainment-OS: Localization and accessibility planning](docs/graphics/netflix/05-localization-and-accessibility-planning.svg)
+
+**Concept and step-by-step architecture:** Derive localization drafts only from approved dialogue and shot descriptions. Align timing, language, rights and human review before export.
+
+**Diagram reading guide:** Approved scene master → Subtitle draft; Approved scene master → Audio description draft; Subtitle draft → Language and timing review; Audio description draft → Language and timing review; Language and timing review → Delivery manifest. Arrows show proposed processing dependencies; the workflow explains conditions and joins.
+
+**How to adapt the current repository:** Extend production and audio specialists with timecoded localization output schema; actual subtitle alignment and dubbing providers are separate adapters.
+
+**Expected outputs, failure handling and validation:** Reject unsupported translations, timing overlaps and unauthorized voice use.
+
+### 06. Studio export release controls
+
+![CineVerse-Agentic-Entertainment-OS: Studio export release controls](docs/graphics/netflix/06-studio-export-release-controls.svg)
+
+**Concept and step-by-step architecture:** Require approved rights, technical completeness and exact asset version before private export. Use original or licensed characters when consent missing.
+
+**Diagram reading guide:** Reviewed project → Likeness and rights evidence; Reviewed project → Continuity and technical check; Likeness and rights evidence → Exact export approval; Continuity and technical check → Exact export approval; Exact export approval → Private deliverable. Arrows show proposed processing dependencies; the workflow explains conditions and joins.
+
+**How to adapt the current repository:** Reuse deterministic rights controls, evaluation and manual composer preparation; add delivery manifest with version hashes and reviewer identity.
+
+**Expected outputs, failure handling and validation:** No unauthorized celebrity likeness, automatic Netflix delivery or claim of studio integration.
+
+Public inspiration: [Netflix Technology Blog](https://netflixtechblog.com/production-media-management-transforming-media-workflows-by-leveraging-the-cloud-1174699e4a08). The reference describes Netflix's published work; the diagrams above are original application proposals for this repository.

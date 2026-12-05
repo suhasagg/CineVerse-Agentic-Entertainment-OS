@@ -1,12 +1,10 @@
 # CineVerse
 
-> **README rendering:** Selected repository-hosted static SVG diagrams render inline. Other screenshots and architecture figures are provided as direct links, so opening this page does not load the entire gallery. Workflow source blocks use plain text instead of dynamic Mermaid rendering.
-
 ### Your imagination. Your story. Your cinema.
 
 A creative entertainment workspace for building cinematic adventures, casting characters, collaborating with friends and hosting shared premieres. Choose a world, direct a story, and bring together specialist AI agents, your own media, and a human-controlled production workflow.
 
-[Discover CineVerse](docs/screenshots/01-discover-b.jpg)
+![Discover CineVerse](docs/screenshots/01-discover-b.jpg)
 
 **13 domain graphs · 24 agent roles · six persistent memory layers · 111 application screens · 94 private reference images**
 
@@ -74,7 +72,7 @@ with intelligent, human-controlled production workflows.
 
 ## Product demo
 
-[Watch the CineVerse product demo](https://www.loom.com/share/cb0d0ffa0c624294868b7ffa71b4fb19)
+[![Watch the CineVerse product demo](https://img.shields.io/badge/Watch%20Product%20Demo-Loom-625DF5?logo=loom&logoColor=white)](https://www.loom.com/share/cb0d0ffa0c624294868b7ffa71b4fb19)
 
 [Watch the 10-minute CineVerse walkthrough on Loom](https://www.loom.com/share/cb0d0ffa0c624294868b7ffa71b4fb19) — explore creative universes, specialist agent workflows, persistent memory, personal casting, collaborative editing, local rendering, social sharing and watch parties.
 
@@ -95,27 +93,27 @@ with intelligent, human-controlled production workflows.
 | Custom Video Studio | Import, annotate, order and trim footage or images |
 | Fan-to-Film | Pitch stories and collect local audience votes |
 
-[Entertainment universes](docs/screenshots/02-universes.jpg)
+![Entertainment universes](docs/screenshots/02-universes.jpg)
 
 ### Adventure Lab
 Eight guided experiences take you from a concept to a creative brief: creature companions, enchanted kingdoms, arcade quests, dream tournaments, alternate endings, episodes and sequels, trailer remix and time capsules. Each experience includes theme-aware visual references, story choices and a relevant agent route. These are cinematic planning experiences, not standalone playable games.
 
-[Adventure Lab](docs/screenshots/59-adventure-lab.jpg)
+![Adventure Lab](docs/screenshots/59-adventure-lab.jpg)
 
 ### Reference collections
 Browse story worlds in the media vault, select reference artwork, then carry the selection into the creation studio. Curated collections balance environments, animation, game scenes, cinematic portraits and arena imagery. Uploaded personal images and videos remain available in the vault for annotation and editing.
 
-[Reference collections](docs/screenshots/91-reference-collections.jpg)
+![Reference collections](docs/screenshots/91-reference-collections.jpg)
 
 ### Direct your production
 Create a brief, specify era and style, cast a personal role, choose reference assets and review a generated shot plan. Annotate media, assemble an ordered timeline, request changes or approve a revision. Local FFmpeg montage renders selected media; optional configured generation providers can produce short shots. Rights, likeness permissions and paid render confirmation are separate controls.
 
-[Production studio](docs/screenshots/19-production-01.jpg)
+![Production studio](docs/screenshots/19-production-01.jpg)
 
 ### Share and premiere together
 Publish cleared projects to your local discovery feed, invite friends to the same reachable trusted workspace, synchronize playback, chat and prepare approved messages for Facebook, WhatsApp, X, YouTube, Instagram, Discord, Reddit, Telegram and LinkedIn. Share composers do not automatically post. Fullscreen cinema and compatible WebXR flat-screen theatre are available.
 
-[Watch party](docs/screenshots/57-watch-party-sharing.jpg)
+![Watch party](docs/screenshots/57-watch-party-sharing.jpg)
 
 ## Agent architecture
 
@@ -137,9 +135,9 @@ The application imports one supervisor, `agents/supervisor.py`, which attaches 1
 
 [Exact code lines for StateGraph, conditional edges, Send, Command and interrupt](docs/GRAPH_SOURCE_MAP.md)
 
-[Agent graph explorer](docs/screenshots/72-agent-studio.jpg)
+![Agent graph explorer](docs/screenshots/72-agent-studio.jpg)
 
-[Parallel production graph](docs/screenshots/81-graph-production.jpg)
+![Parallel production graph](docs/screenshots/81-graph-production.jpg)
 
 ### Persistent memory
 | Layer | Purpose |
@@ -210,263 +208,263 @@ See [Deployment Guide](docs/DEPLOYMENT.md), [Media Provenance](docs/MEDIA_DATASE
 
 **Discover landing and workspace metrics** | **Twelve entertainment universes** |
 --- | --- |
-[Discover landing and workspace metrics](docs/screenshots/01-discover.jpg) | [Twelve entertainment universes](docs/screenshots/02-universes.jpg) |
+[![Discover landing and workspace metrics](docs/screenshots/01-discover.jpg)](docs/screenshots/01-discover.jpg) | [![Twelve entertainment universes](docs/screenshots/02-universes.jpg)](docs/screenshots/02-universes.jpg) |
 
 **Published sample productions** |
 --- |
-[Published sample productions](docs/screenshots/03-community.jpg) |
+[![Published sample productions](docs/screenshots/03-community.jpg)](docs/screenshots/03-community.jpg) |
 
 
 ### Creation briefs
 
 **Creation brief: Hollywood Studio** | **Creation brief: Dream Wrestling** |
 --- | --- |
-[Creation brief: Hollywood Studio](docs/screenshots/04-brief-01.jpg) | [Creation brief: Dream Wrestling](docs/screenshots/05-brief-02.jpg) |
+[![Creation brief: Hollywood Studio](docs/screenshots/04-brief-01.jpg)](docs/screenshots/04-brief-01.jpg) | [![Creation brief: Dream Wrestling](docs/screenshots/05-brief-02.jpg)](docs/screenshots/05-brief-02.jpg) |
 
 **Creation brief: Animation Universe** | **Creation brief: Nostalgia Cinema** |
 --- | --- |
-[Creation brief: Animation Universe](docs/screenshots/06-brief-03.jpg) | [Creation brief: Nostalgia Cinema](docs/screenshots/07-brief-04.jpg) |
+[![Creation brief: Animation Universe](docs/screenshots/06-brief-03.jpg)](docs/screenshots/06-brief-03.jpg) | [![Creation brief: Nostalgia Cinema](docs/screenshots/07-brief-04.jpg)](docs/screenshots/07-brief-04.jpg) |
 
 **Creation brief: GameVerse** | **Creation brief: Star in Your Movie** |
 --- | --- |
-[Creation brief: GameVerse](docs/screenshots/08-brief-05.jpg) | [Creation brief: Star in Your Movie](docs/screenshots/09-brief-06.jpg) |
+[![Creation brief: GameVerse](docs/screenshots/08-brief-05.jpg)](docs/screenshots/08-brief-05.jpg) | [![Creation brief: Star in Your Movie](docs/screenshots/09-brief-06.jpg)](docs/screenshots/09-brief-06.jpg) |
 
 **Creation brief: Memory Worlds** | **Creation brief: Crossover Worlds** |
 --- | --- |
-[Creation brief: Memory Worlds](docs/screenshots/10-brief-07.jpg) | [Creation brief: Crossover Worlds](docs/screenshots/11-brief-08.jpg) |
+[![Creation brief: Memory Worlds](docs/screenshots/10-brief-07.jpg)](docs/screenshots/10-brief-07.jpg) | [![Creation brief: Crossover Worlds](docs/screenshots/11-brief-08.jpg)](docs/screenshots/11-brief-08.jpg) |
 
 **Creation brief: Alternate Endings** | **Creation brief: Fantasy Sports** |
 --- | --- |
-[Creation brief: Alternate Endings](docs/screenshots/12-brief-09.jpg) | [Creation brief: Fantasy Sports](docs/screenshots/13-brief-10.jpg) |
+[![Creation brief: Alternate Endings](docs/screenshots/12-brief-09.jpg)](docs/screenshots/12-brief-09.jpg) | [![Creation brief: Fantasy Sports](docs/screenshots/13-brief-10.jpg)](docs/screenshots/13-brief-10.jpg) |
 
 **Creation brief: Custom Video Studio** | **Creation brief: Fan-to-Film** |
 --- | --- |
-[Creation brief: Custom Video Studio](docs/screenshots/14-brief-11.jpg) | [Creation brief: Fan-to-Film](docs/screenshots/15-brief-12.jpg) |
+[![Creation brief: Custom Video Studio](docs/screenshots/14-brief-11.jpg)](docs/screenshots/14-brief-11.jpg) | [![Creation brief: Fan-to-Film](docs/screenshots/15-brief-12.jpg)](docs/screenshots/15-brief-12.jpg) |
 
 
 ### Media vault & production library
 
 **Google Photos sources and media import** | **Custom assets and collaborative annotations** |
 --- | --- |
-[Google Photos sources and media import](docs/screenshots/16-media-import.jpg) | [Custom assets and collaborative annotations](docs/screenshots/17-media-annotations.jpg) |
+[![Google Photos sources and media import](docs/screenshots/16-media-import.jpg)](docs/screenshots/16-media-import.jpg) | [![Custom assets and collaborative annotations](docs/screenshots/17-media-annotations.jpg)](docs/screenshots/17-media-annotations.jpg) |
 
 **Production library with sample projects** |
 --- |
-[Production library with sample projects](docs/screenshots/18-production-library.jpg) |
+[![Production library with sample projects](docs/screenshots/18-production-library.jpg)](docs/screenshots/18-production-library.jpg) |
 
 
 ### Production workspaces
 
 **Production control and agent trace: The Atlas Protocol** | **Production control and agent trace: Clash of Titans** |
 --- | --- |
-[Production control and agent trace: The Atlas Protocol](docs/screenshots/19-production-01.jpg) | [Production control and agent trace: Clash of Titans](docs/screenshots/20-production-02.jpg) |
+[![Production control and agent trace: The Atlas Protocol](docs/screenshots/19-production-01.jpg)](docs/screenshots/19-production-01.jpg) | [![Production control and agent trace: Clash of Titans](docs/screenshots/20-production-02.jpg)](docs/screenshots/20-production-02.jpg) |
 
 **Production control and agent trace: Lantern Kingdom** | **Production control and agent trace: Midnight on Sunset** |
 --- | --- |
-[Production control and agent trace: Lantern Kingdom](docs/screenshots/21-production-03.jpg) | [Production control and agent trace: Midnight on Sunset](docs/screenshots/22-production-04.jpg) |
+[![Production control and agent trace: Lantern Kingdom](docs/screenshots/21-production-03.jpg)](docs/screenshots/21-production-03.jpg) | [![Production control and agent trace: Midnight on Sunset](docs/screenshots/22-production-04.jpg)](docs/screenshots/22-production-04.jpg) |
 
 **Production control and agent trace: Velocity Rift** | **Production control and agent trace: Beyond the Horizon** |
 --- | --- |
-[Production control and agent trace: Velocity Rift](docs/screenshots/23-production-05.jpg) | [Production control and agent trace: Beyond the Horizon](docs/screenshots/24-production-06.jpg) |
+[![Production control and agent trace: Velocity Rift](docs/screenshots/23-production-05.jpg)](docs/screenshots/23-production-05.jpg) | [![Production control and agent trace: Beyond the Horizon](docs/screenshots/24-production-06.jpg)](docs/screenshots/24-production-06.jpg) |
 
 **Production control and agent trace: Summer of Tomorrow** | **Production control and agent trace: Seven Gates** |
 --- | --- |
-[Production control and agent trace: Summer of Tomorrow](docs/screenshots/25-production-07.jpg) | [Production control and agent trace: Seven Gates](docs/screenshots/26-production-08.jpg) |
+[![Production control and agent trace: Summer of Tomorrow](docs/screenshots/25-production-07.jpg)](docs/screenshots/25-production-07.jpg) | [![Production control and agent trace: Seven Gates](docs/screenshots/26-production-08.jpg)](docs/screenshots/26-production-08.jpg) |
 
 **Production control and agent trace: Second Choice** | **Production control and agent trace: Final at Aurora** |
 --- | --- |
-[Production control and agent trace: Second Choice](docs/screenshots/27-production-09.jpg) | [Production control and agent trace: Final at Aurora](docs/screenshots/28-production-10.jpg) |
+[![Production control and agent trace: Second Choice](docs/screenshots/27-production-09.jpg)](docs/screenshots/27-production-09.jpg) | [![Production control and agent trace: Final at Aurora](docs/screenshots/28-production-10.jpg)](docs/screenshots/28-production-10.jpg) |
 
 **Production control and agent trace: Postcards from Aurora** | **Production control and agent trace: City Above Clouds** |
 --- | --- |
-[Production control and agent trace: Postcards from Aurora](docs/screenshots/29-production-11.jpg) | [Production control and agent trace: City Above Clouds](docs/screenshots/30-production-12.jpg) |
+[![Production control and agent trace: Postcards from Aurora](docs/screenshots/29-production-11.jpg)](docs/screenshots/29-production-11.jpg) | [![Production control and agent trace: City Above Clouds](docs/screenshots/30-production-12.jpg)](docs/screenshots/30-production-12.jpg) |
 
 
 ### Casting, timeline, collaboration & distribution
 
 **Casting workspace: The Atlas Protocol** | **Casting workspace: Clash of Titans** |
 --- | --- |
-[Casting workspace: The Atlas Protocol](docs/screenshots/31-casting-01.jpg) | [Casting workspace: Clash of Titans](docs/screenshots/32-casting-02.jpg) |
+[![Casting workspace: The Atlas Protocol](docs/screenshots/31-casting-01.jpg)](docs/screenshots/31-casting-01.jpg) | [![Casting workspace: Clash of Titans](docs/screenshots/32-casting-02.jpg)](docs/screenshots/32-casting-02.jpg) |
 
 **Casting workspace: Lantern Kingdom** | **Casting workspace: Midnight on Sunset** |
 --- | --- |
-[Casting workspace: Lantern Kingdom](docs/screenshots/33-casting-03.jpg) | [Casting workspace: Midnight on Sunset](docs/screenshots/34-casting-04.jpg) |
+[![Casting workspace: Lantern Kingdom](docs/screenshots/33-casting-03.jpg)](docs/screenshots/33-casting-03.jpg) | [![Casting workspace: Midnight on Sunset](docs/screenshots/34-casting-04.jpg)](docs/screenshots/34-casting-04.jpg) |
 
 **Casting workspace: Velocity Rift** | **Timeline workspace: The Atlas Protocol** |
 --- | --- |
-[Casting workspace: Velocity Rift](docs/screenshots/35-casting-05.jpg) | [Timeline workspace: The Atlas Protocol](docs/screenshots/36-timeline-01.jpg) |
+[![Casting workspace: Velocity Rift](docs/screenshots/35-casting-05.jpg)](docs/screenshots/35-casting-05.jpg) | [![Timeline workspace: The Atlas Protocol](docs/screenshots/36-timeline-01.jpg)](docs/screenshots/36-timeline-01.jpg) |
 
 **Timeline workspace: Velocity Rift** | **Timeline workspace: Postcards from Aurora** |
 --- | --- |
-[Timeline workspace: Velocity Rift](docs/screenshots/37-timeline-05.jpg) | [Timeline workspace: Postcards from Aurora](docs/screenshots/38-timeline-11.jpg) |
+[![Timeline workspace: Velocity Rift](docs/screenshots/37-timeline-05.jpg)](docs/screenshots/37-timeline-05.jpg) | [![Timeline workspace: Postcards from Aurora](docs/screenshots/38-timeline-11.jpg)](docs/screenshots/38-timeline-11.jpg) |
 
 **Review workspace: The Atlas Protocol** | **Review workspace: Clash of Titans** |
 --- | --- |
-[Review workspace: The Atlas Protocol](docs/screenshots/39-review-01.jpg) | [Review workspace: Clash of Titans](docs/screenshots/40-review-02.jpg) |
+[![Review workspace: The Atlas Protocol](docs/screenshots/39-review-01.jpg)](docs/screenshots/39-review-01.jpg) | [![Review workspace: Clash of Titans](docs/screenshots/40-review-02.jpg)](docs/screenshots/40-review-02.jpg) |
 
 **Review workspace: Lantern Kingdom** | **Distribution workspace: The Atlas Protocol** |
 --- | --- |
-[Review workspace: Lantern Kingdom](docs/screenshots/41-review-03.jpg) | [Distribution workspace: The Atlas Protocol](docs/screenshots/42-distribution-01.jpg) |
+[![Review workspace: Lantern Kingdom](docs/screenshots/41-review-03.jpg)](docs/screenshots/41-review-03.jpg) | [![Distribution workspace: The Atlas Protocol](docs/screenshots/42-distribution-01.jpg)](docs/screenshots/42-distribution-01.jpg) |
 
 **Distribution workspace: Clash of Titans** |
 --- |
-[Distribution workspace: Clash of Titans](docs/screenshots/43-distribution-02.jpg) |
+[![Distribution workspace: Clash of Titans](docs/screenshots/43-distribution-02.jpg)](docs/screenshots/43-distribution-02.jpg) |
 
 
 ### Cinema, governance, memory & sharing
 
 **Watch-party directory** | **Shared local montage and party chat** |
 --- | --- |
-[Watch-party directory](docs/screenshots/44-rooms.jpg) | [Shared local montage and party chat](docs/screenshots/45-watch-montage.jpg) |
+[![Watch-party directory](docs/screenshots/44-rooms.jpg)](docs/screenshots/44-rooms.jpg) | [![Shared local montage and party chat](docs/screenshots/45-watch-montage.jpg)](docs/screenshots/45-watch-montage.jpg) |
 
 **Shared storyboard and group review** | **Fullscreen and WebXR theatre settings** |
 --- | --- |
-[Shared storyboard and group review](docs/screenshots/46-watch-storyboard.jpg) | [Fullscreen and WebXR theatre settings](docs/screenshots/47-immersive.jpg) |
+[![Shared storyboard and group review](docs/screenshots/46-watch-storyboard.jpg)](docs/screenshots/46-watch-storyboard.jpg) | [![Fullscreen and WebXR theatre settings](docs/screenshots/47-immersive.jpg)](docs/screenshots/47-immersive.jpg) |
 
 **Rendered local montage in cinema player** | **Integration status and audit trail** |
 --- | --- |
-[Rendered local montage in cinema player](docs/screenshots/48-cinema-player.jpg) | [Integration status and audit trail](docs/screenshots/49-governance.jpg) |
+[![Rendered local montage in cinema player](docs/screenshots/48-cinema-player.jpg)](docs/screenshots/48-cinema-player.jpg) | [![Integration status and audit trail](docs/screenshots/49-governance.jpg)](docs/screenshots/49-governance.jpg) |
 
 **Private production held by rights gate** | **Responsive mobile discovery** |
 --- | --- |
-[Private production held by rights gate](docs/screenshots/50-rights-hold.jpg) | [Responsive mobile discovery](docs/screenshots/51-mobile-discover.jpg) |
+[![Private production held by rights gate](docs/screenshots/50-rights-hold.jpg)](docs/screenshots/50-rights-hold.jpg) | [![Responsive mobile discovery](docs/screenshots/51-mobile-discover.jpg)](docs/screenshots/51-mobile-discover.jpg) |
 
 **Responsive mobile creation** | **Six-layer persistent memory controls** |
 --- | --- |
-[Responsive mobile creation](docs/screenshots/52-mobile-create.jpg) | [Six-layer persistent memory controls](docs/screenshots/53-agent-memory.jpg) |
+[![Responsive mobile creation](docs/screenshots/52-mobile-create.jpg)](docs/screenshots/52-mobile-create.jpg) | [![Six-layer persistent memory controls](docs/screenshots/53-agent-memory.jpg)](docs/screenshots/53-agent-memory.jpg) |
 
 **Platform-specific social sharing and approval** | **Facebook composer preparation with explicit approval** |
 --- | --- |
-[Platform-specific social sharing and approval](docs/screenshots/54-social-integrations.jpg) | [Facebook composer preparation with explicit approval](docs/screenshots/55-share-facebook.jpg) |
+[![Platform-specific social sharing and approval](docs/screenshots/54-social-integrations.jpg)](docs/screenshots/54-social-integrations.jpg) | [![Facebook composer preparation with explicit approval](docs/screenshots/55-share-facebook.jpg)](docs/screenshots/55-share-facebook.jpg) |
 
 **YouTube Studio publication preparation** | **Media-rich watch party with invitation, chat and social destinations** |
 --- | --- |
-[YouTube Studio publication preparation](docs/screenshots/56-share-youtube.jpg) | [Media-rich watch party with invitation, chat and social destinations](docs/screenshots/57-watch-party-sharing.jpg) |
+[![YouTube Studio publication preparation](docs/screenshots/56-share-youtube.jpg)](docs/screenshots/56-share-youtube.jpg) | [![Media-rich watch party with invitation, chat and social destinations](docs/screenshots/57-watch-party-sharing.jpg)](docs/screenshots/57-watch-party-sharing.jpg) |
 
 **WhatsApp watch-party invitation ready for approval** |
 --- |
-[WhatsApp watch-party invitation ready for approval](docs/screenshots/58-watch-party-whatsapp.jpg) |
+[![WhatsApp watch-party invitation ready for approval](docs/screenshots/58-watch-party-whatsapp.jpg)](docs/screenshots/58-watch-party-whatsapp.jpg) |
 
 
 ### Adventure Lab
 
 **Adventure Lab: eight creative experiences** | **Additional experience cards** |
 --- | --- |
-[Adventure Lab: eight creative experiences](docs/screenshots/59-adventure-lab.jpg) | [Additional experience cards](docs/screenshots/60-adventure-catalog.jpg) |
+[![Adventure Lab: eight creative experiences](docs/screenshots/59-adventure-lab.jpg)](docs/screenshots/59-adventure-lab.jpg) | [![Additional experience cards](docs/screenshots/60-adventure-catalog.jpg)](docs/screenshots/60-adventure-catalog.jpg) |
 
 **Adventure Lab: creatures with curated media and selectable storyline** | **Adventure Lab: fantasy with curated media and selectable storyline** |
 --- | --- |
-[Adventure Lab: creatures with curated media and selectable storyline](docs/screenshots/61-lab-creatures.jpg) | [Adventure Lab: fantasy with curated media and selectable storyline](docs/screenshots/62-lab-fantasy.jpg) |
+[![Adventure Lab: creatures with curated media and selectable storyline](docs/screenshots/61-lab-creatures.jpg)](docs/screenshots/61-lab-creatures.jpg) | [![Adventure Lab: fantasy with curated media and selectable storyline](docs/screenshots/62-lab-fantasy.jpg)](docs/screenshots/62-lab-fantasy.jpg) |
 
 **Adventure Lab: arcade with curated media and selectable storyline** | **Adventure Lab: tournament with curated media and selectable storyline** |
 --- | --- |
-[Adventure Lab: arcade with curated media and selectable storyline](docs/screenshots/63-lab-arcade.jpg) | [Adventure Lab: tournament with curated media and selectable storyline](docs/screenshots/64-lab-tournament.jpg) |
+[![Adventure Lab: arcade with curated media and selectable storyline](docs/screenshots/63-lab-arcade.jpg)](docs/screenshots/63-lab-arcade.jpg) | [![Adventure Lab: tournament with curated media and selectable storyline](docs/screenshots/64-lab-tournament.jpg)](docs/screenshots/64-lab-tournament.jpg) |
 
 **Adventure Lab: branches with curated media and selectable storyline** | **Adventure Lab: episodes with curated media and selectable storyline** |
 --- | --- |
-[Adventure Lab: branches with curated media and selectable storyline](docs/screenshots/65-lab-branches.jpg) | [Adventure Lab: episodes with curated media and selectable storyline](docs/screenshots/66-lab-episodes.jpg) |
+[![Adventure Lab: branches with curated media and selectable storyline](docs/screenshots/65-lab-branches.jpg)](docs/screenshots/65-lab-branches.jpg) | [![Adventure Lab: episodes with curated media and selectable storyline](docs/screenshots/66-lab-episodes.jpg)](docs/screenshots/66-lab-episodes.jpg) |
 
 **Adventure Lab: trailers with curated media and selectable storyline** | **Adventure Lab: memory with curated media and selectable storyline** |
 --- | --- |
-[Adventure Lab: trailers with curated media and selectable storyline](docs/screenshots/67-lab-trailers.jpg) | [Adventure Lab: memory with curated media and selectable storyline](docs/screenshots/68-lab-memory.jpg) |
+[![Adventure Lab: trailers with curated media and selectable storyline](docs/screenshots/67-lab-trailers.jpg)](docs/screenshots/67-lab-trailers.jpg) | [![Adventure Lab: memory with curated media and selectable storyline](docs/screenshots/68-lab-memory.jpg)](docs/screenshots/68-lab-memory.jpg) |
 
 **Arcade quest alternate storyline and selected references** | **Adventure brief transferred to the production creation studio** |
 --- | --- |
-[Arcade quest alternate storyline and selected references](docs/screenshots/69-arcade-selected.jpg) | [Adventure brief transferred to the production creation studio](docs/screenshots/70-lab-to-create.jpg) |
+[![Arcade quest alternate storyline and selected references](docs/screenshots/69-arcade-selected.jpg)](docs/screenshots/69-arcade-selected.jpg) | [![Adventure brief transferred to the production creation studio](docs/screenshots/70-lab-to-create.jpg)](docs/screenshots/70-lab-to-create.jpg) |
 
 **Responsive Adventure Lab on mobile** |
 --- |
-[Responsive Adventure Lab on mobile](docs/screenshots/71-mobile-adventures.jpg) |
+[![Responsive Adventure Lab on mobile](docs/screenshots/71-mobile-adventures.jpg)](docs/screenshots/71-mobile-adventures.jpg) |
 
 
 ### Native graph explorer, approvals & watch-party invitations
 
 **Domain graph explorer and artwork** | **Domain conditional graph: cinema** |
 --- | --- |
-[Domain graph explorer and artwork](docs/screenshots/72-agent-studio.jpg) | [Domain conditional graph: cinema](docs/screenshots/73-graph-cinema.jpg) |
+[![Domain graph explorer and artwork](docs/screenshots/72-agent-studio.jpg)](docs/screenshots/72-agent-studio.jpg) | [![Domain conditional graph: cinema](docs/screenshots/73-graph-cinema.jpg)](docs/screenshots/73-graph-cinema.jpg) |
 
 **Domain conditional graph: wrestling** | **Domain conditional graph: animation** |
 --- | --- |
-[Domain conditional graph: wrestling](docs/screenshots/74-graph-wrestling.jpg) | [Domain conditional graph: animation](docs/screenshots/75-graph-animation.jpg) |
+[![Domain conditional graph: wrestling](docs/screenshots/74-graph-wrestling.jpg)](docs/screenshots/74-graph-wrestling.jpg) | [![Domain conditional graph: animation](docs/screenshots/75-graph-animation.jpg)](docs/screenshots/75-graph-animation.jpg) |
 
 **Domain conditional graph: gaming** | **Domain conditional graph: nostalgia** |
 --- | --- |
-[Domain conditional graph: gaming](docs/screenshots/76-graph-gaming.jpg) | [Domain conditional graph: nostalgia](docs/screenshots/77-graph-nostalgia.jpg) |
+[![Domain conditional graph: gaming](docs/screenshots/76-graph-gaming.jpg)](docs/screenshots/76-graph-gaming.jpg) | [![Domain conditional graph: nostalgia](docs/screenshots/77-graph-nostalgia.jpg)](docs/screenshots/77-graph-nostalgia.jpg) |
 
 **Domain conditional graph: avatar** | **Domain conditional graph: memory_worlds** |
 --- | --- |
-[Domain conditional graph: avatar](docs/screenshots/78-graph-avatar.jpg) | [Domain conditional graph: memory_worlds](docs/screenshots/79-graph-memory_worlds.jpg) |
+[![Domain conditional graph: avatar](docs/screenshots/78-graph-avatar.jpg)](docs/screenshots/78-graph-avatar.jpg) | [![Domain conditional graph: memory_worlds](docs/screenshots/79-graph-memory_worlds.jpg)](docs/screenshots/79-graph-memory_worlds.jpg) |
 
 **Domain conditional graph: retrieval** | **Domain conditional graph: production** |
 --- | --- |
-[Domain conditional graph: retrieval](docs/screenshots/80-graph-retrieval.jpg) | [Domain conditional graph: production](docs/screenshots/81-graph-production.jpg) |
+[![Domain conditional graph: retrieval](docs/screenshots/80-graph-retrieval.jpg)](docs/screenshots/80-graph-retrieval.jpg) | [![Domain conditional graph: production](docs/screenshots/81-graph-production.jpg)](docs/screenshots/81-graph-production.jpg) |
 
 **Domain conditional graph: collaboration** | **Domain conditional graph: evaluation** |
 --- | --- |
-[Domain conditional graph: collaboration](docs/screenshots/82-graph-collaboration.jpg) | [Domain conditional graph: evaluation](docs/screenshots/83-graph-evaluation.jpg) |
+[![Domain conditional graph: collaboration](docs/screenshots/82-graph-collaboration.jpg)](docs/screenshots/82-graph-collaboration.jpg) | [![Domain conditional graph: evaluation](docs/screenshots/83-graph-evaluation.jpg)](docs/screenshots/83-graph-evaluation.jpg) |
 
 **Domain conditional graph: social** | **Domain conditional graph: rendering** |
 --- | --- |
-[Domain conditional graph: social](docs/screenshots/84-graph-social.jpg) | [Domain conditional graph: rendering](docs/screenshots/85-graph-rendering.jpg) |
+[![Domain conditional graph: social](docs/screenshots/84-graph-social.jpg)](docs/screenshots/84-graph-social.jpg) | [![Domain conditional graph: rendering](docs/screenshots/85-graph-rendering.jpg)](docs/screenshots/85-graph-rendering.jpg) |
 
 **Checkpoint approval: pending** | **Checkpoint approval: approved** |
 --- | --- |
-[Checkpoint approval: pending](docs/screenshots/86-approval-pending.jpg) | [Checkpoint approval: approved](docs/screenshots/87-approval-approved.jpg) |
+[![Checkpoint approval: pending](docs/screenshots/86-approval-pending.jpg)](docs/screenshots/86-approval-pending.jpg) | [![Checkpoint approval: approved](docs/screenshots/87-approval-approved.jpg)](docs/screenshots/87-approval-approved.jpg) |
 
 **Checkpoint approval: rejected** | **Telegram watch-party invitation preview** |
 --- | --- |
-[Checkpoint approval: rejected](docs/screenshots/88-approval-rejected.jpg) | [Telegram watch-party invitation preview](docs/screenshots/89-watch-party-telegram.jpg) |
+[![Checkpoint approval: rejected](docs/screenshots/88-approval-rejected.jpg)](docs/screenshots/88-approval-rejected.jpg) | [![Telegram watch-party invitation preview](docs/screenshots/89-watch-party-telegram.jpg)](docs/screenshots/89-watch-party-telegram.jpg) |
 
 **Responsive orchestration explorer** |
 --- |
-[Responsive orchestration explorer](docs/screenshots/90-mobile-agent-studio.jpg) |
+[![Responsive orchestration explorer](docs/screenshots/90-mobile-agent-studio.jpg)](docs/screenshots/90-mobile-agent-studio.jpg) |
 
 
 ### Themed reference boards & social composers
 
 **Curated theme boards and selectable reference artwork** | **Curated reference board: Hollywood Studio** |
 --- | --- |
-[Curated theme boards and selectable reference artwork](docs/screenshots/91-reference-collections.jpg) | [Curated reference board: Hollywood Studio](docs/screenshots/92-reference-hollywood-studio.jpg) |
+[![Curated theme boards and selectable reference artwork](docs/screenshots/91-reference-collections.jpg)](docs/screenshots/91-reference-collections.jpg) | [![Curated reference board: Hollywood Studio](docs/screenshots/92-reference-hollywood-studio.jpg)](docs/screenshots/92-reference-hollywood-studio.jpg) |
 
 **Curated reference board: Nostalgia Cinema** | **Curated reference board: GameVerse** |
 --- | --- |
-[Curated reference board: Nostalgia Cinema](docs/screenshots/93-reference-nostalgia-cinema.jpg) | [Curated reference board: GameVerse](docs/screenshots/94-reference-gameverse.jpg) |
+[![Curated reference board: Nostalgia Cinema](docs/screenshots/93-reference-nostalgia-cinema.jpg)](docs/screenshots/93-reference-nostalgia-cinema.jpg) | [![Curated reference board: GameVerse](docs/screenshots/94-reference-gameverse.jpg)](docs/screenshots/94-reference-gameverse.jpg) |
 
 **Curated reference board: Fantasy Worlds** | **Curated reference board: Creature Adventures** |
 --- | --- |
-[Curated reference board: Fantasy Worlds](docs/screenshots/95-reference-fantasy-worlds.jpg) | [Curated reference board: Creature Adventures](docs/screenshots/96-reference-creature-adventures.jpg) |
+[![Curated reference board: Fantasy Worlds](docs/screenshots/95-reference-fantasy-worlds.jpg)](docs/screenshots/95-reference-fantasy-worlds.jpg) | [![Curated reference board: Creature Adventures](docs/screenshots/96-reference-creature-adventures.jpg)](docs/screenshots/96-reference-creature-adventures.jpg) |
 
 **Curated reference board: Dream Wrestling** | **Curated reference board: Star in Your Movie** |
 --- | --- |
-[Curated reference board: Dream Wrestling](docs/screenshots/97-reference-dream-wrestling.jpg) | [Curated reference board: Star in Your Movie](docs/screenshots/98-reference-star-in-your-movie.jpg) |
+[![Curated reference board: Dream Wrestling](docs/screenshots/97-reference-dream-wrestling.jpg)](docs/screenshots/97-reference-dream-wrestling.jpg) | [![Curated reference board: Star in Your Movie](docs/screenshots/98-reference-star-in-your-movie.jpg)](docs/screenshots/98-reference-star-in-your-movie.jpg) |
 
 **Curated reference board: Memory Worlds** | **Curated reference board: Arcade Quest** |
 --- | --- |
-[Curated reference board: Memory Worlds](docs/screenshots/99-reference-memory-worlds.jpg) | [Curated reference board: Arcade Quest](docs/screenshots/100-reference-arcade-quest.jpg) |
+[![Curated reference board: Memory Worlds](docs/screenshots/99-reference-memory-worlds.jpg)](docs/screenshots/99-reference-memory-worlds.jpg) | [![Curated reference board: Arcade Quest](docs/screenshots/100-reference-arcade-quest.jpg)](docs/screenshots/100-reference-arcade-quest.jpg) |
 
 **Curated reference board: Crossover Worlds** | **Curated reference board: Fantasy Sports** |
 --- | --- |
-[Curated reference board: Crossover Worlds](docs/screenshots/101-reference-crossover-worlds.jpg) | [Curated reference board: Fantasy Sports](docs/screenshots/102-reference-fantasy-sports.jpg) |
+[![Curated reference board: Crossover Worlds](docs/screenshots/101-reference-crossover-worlds.jpg)](docs/screenshots/101-reference-crossover-worlds.jpg) | [![Curated reference board: Fantasy Sports](docs/screenshots/102-reference-fantasy-sports.jpg)](docs/screenshots/102-reference-fantasy-sports.jpg) |
 
 **Curated reference board: Custom Video Studio** | **Selected adventure reference ready for creative brief** |
 --- | --- |
-[Curated reference board: Custom Video Studio](docs/screenshots/103-reference-custom-video-studio.jpg) | [Selected adventure reference ready for creative brief](docs/screenshots/104-reference-selected.jpg) |
+[![Curated reference board: Custom Video Studio](docs/screenshots/103-reference-custom-video-studio.jpg)](docs/screenshots/103-reference-custom-video-studio.jpg) | [![Selected adventure reference ready for creative brief](docs/screenshots/104-reference-selected.jpg)](docs/screenshots/104-reference-selected.jpg) |
 
 **Theme and chosen reference carried into creation studio** | **X distribution composer preparation** |
 --- | --- |
-[Theme and chosen reference carried into creation studio](docs/screenshots/105-reference-to-brief.jpg) | [X distribution composer preparation](docs/screenshots/106-share-x.jpg) |
+[![Theme and chosen reference carried into creation studio](docs/screenshots/105-reference-to-brief.jpg)](docs/screenshots/105-reference-to-brief.jpg) | [![X distribution composer preparation](docs/screenshots/106-share-x.jpg)](docs/screenshots/106-share-x.jpg) |
 
 **Instagram distribution composer preparation** | **Discord distribution composer preparation** |
 --- | --- |
-[Instagram distribution composer preparation](docs/screenshots/107-share-instagram.jpg) | [Discord distribution composer preparation](docs/screenshots/108-share-discord.jpg) |
+[![Instagram distribution composer preparation](docs/screenshots/107-share-instagram.jpg)](docs/screenshots/107-share-instagram.jpg) | [![Discord distribution composer preparation](docs/screenshots/108-share-discord.jpg)](docs/screenshots/108-share-discord.jpg) |
 
 **Reddit distribution composer preparation** | **LinkedIn distribution composer preparation** |
 --- | --- |
-[Reddit distribution composer preparation](docs/screenshots/109-share-reddit.jpg) | [LinkedIn distribution composer preparation](docs/screenshots/110-share-linkedin.jpg) |
+[![Reddit distribution composer preparation](docs/screenshots/109-share-reddit.jpg)](docs/screenshots/109-share-reddit.jpg) | [![LinkedIn distribution composer preparation](docs/screenshots/110-share-linkedin.jpg)](docs/screenshots/110-share-linkedin.jpg) |
 
 **Responsive themed reference board** |
 --- |
-[Responsive themed reference board](docs/screenshots/111-mobile-reference-boards.jpg) |
+[![Responsive themed reference board](docs/screenshots/111-mobile-reference-boards.jpg)](docs/screenshots/111-mobile-reference-boards.jpg) |
 
 
 ### Bundled Media
@@ -509,7 +507,7 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 
 ### 02. Reels and Stories format adaptation
 
-[CineVerse-Agentic-Entertainment-OS: Reels and Stories format adaptation](docs/graphics/meta-facebook/02-reels-and-stories-format-adaptation.svg)
+![CineVerse-Agentic-Entertainment-OS: Reels and Stories format adaptation](docs/graphics/meta-facebook/02-reels-and-stories-format-adaptation.svg)
 
 **Concept and step-by-step workflow:** Adapt reviewed story plan to vertical framing and caption concept, preserving continuity and explicit rights. Do not claim video rendering or publishing occurs.
 
@@ -521,7 +519,7 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 
 ### 03. Collaboration feedback lifecycle
 
-[CineVerse-Agentic-Entertainment-OS: Collaboration feedback lifecycle](docs/graphics/meta-facebook/03-collaboration-feedback-lifecycle.svg)
+![CineVerse-Agentic-Entertainment-OS: Collaboration feedback lifecycle](docs/graphics/meta-facebook/03-collaboration-feedback-lifecycle.svg)
 
 **Concept and step-by-step workflow:** Only invited collaborators see shared project; feedback is recorded by revision, changes trigger bounded repair and review before export.
 
@@ -533,7 +531,7 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 
 ### 04. Likeness and reference provenance graph
 
-[CineVerse-Agentic-Entertainment-OS: Likeness and reference provenance graph](docs/graphics/meta-facebook/04-likeness-and-reference-provenance-graph.svg)
+![CineVerse-Agentic-Entertainment-OS: Likeness and reference provenance graph](docs/graphics/meta-facebook/04-likeness-and-reference-provenance-graph.svg)
 
 **Concept and step-by-step workflow:** Evaluate supplied reference consent and permitted use, choose authorized likeness or original alternative, preserve source restrictions before export.
 
@@ -545,7 +543,7 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 
 ### 05. Shared premiere experience concept
 
-[CineVerse-Agentic-Entertainment-OS: Shared premiere experience concept](docs/graphics/meta-facebook/05-shared-premiere-experience-concept.svg)
+![CineVerse-Agentic-Entertainment-OS: Shared premiere experience concept](docs/graphics/meta-facebook/05-shared-premiere-experience-concept.svg)
 
 **Concept and step-by-step workflow:** Prepare a session with user-selected invitees, separate viewing and comments from publication, and record consented reactions only.
 
@@ -557,7 +555,7 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 
 ### 06. Manual social composer handoff
 
-[CineVerse-Agentic-Entertainment-OS: Manual social composer handoff](docs/graphics/meta-facebook/06-manual-social-composer-handoff.svg)
+![CineVerse-Agentic-Entertainment-OS: Manual social composer handoff](docs/graphics/meta-facebook/06-manual-social-composer-handoff.svg)
 
 **Concept and step-by-step workflow:** Prepare approved asset references and caption, show exact destination/content and let user manually share or use separately approved owned-account adapter.
 
@@ -569,7 +567,7 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 
 ### 07. Media evidence and repair loop
 
-[CineVerse-Agentic-Entertainment-OS: Media evidence and repair loop](docs/graphics/meta-facebook/07-media-evidence-and-repair-loop.svg)
+![CineVerse-Agentic-Entertainment-OS: Media evidence and repair loop](docs/graphics/meta-facebook/07-media-evidence-and-repair-loop.svg)
 
 **Concept and step-by-step workflow:** Validate required shot fields and continuity, apply at most documented repair attempts, recheck rights and hold failures.
 
@@ -581,7 +579,7 @@ Independent proposed adaptations; no live Meta integration, official affiliation
 
 ### 08. Social export verification
 
-[CineVerse-Agentic-Entertainment-OS: Social export verification](docs/graphics/meta-facebook/08-social-export-verification.svg)
+![CineVerse-Agentic-Entertainment-OS: Social export verification](docs/graphics/meta-facebook/08-social-export-verification.svg)
 
 **Concept and step-by-step workflow:** Use synthetic stories and authorized reference fixtures, test graph scheduling, bounded repairs and no unauthorized publish.
 
@@ -601,7 +599,7 @@ These are independent proposed adaptations informed by public engineering writin
 
 ### 01. Studio preproduction task graph
 
-[CineVerse-Agentic-Entertainment-OS: Studio preproduction task graph](docs/graphics/netflix/01-studio-preproduction-task-graph.svg)
+![CineVerse-Agentic-Entertainment-OS: Studio preproduction task graph](docs/graphics/netflix/01-studio-preproduction-task-graph.svg)
 
 **Concept and step-by-step architecture:** Translate approved story into structured scene and shot contracts; dispatch visual and audio planning independently, join required results and verify continuity before production.
 
@@ -613,7 +611,7 @@ These are independent proposed adaptations informed by public engineering writin
 
 ### 02. Camera asset ingest and integrity
 
-[CineVerse-Agentic-Entertainment-OS: Camera asset ingest and integrity](docs/graphics/netflix/02-camera-asset-ingest-and-integrity.svg)
+![CineVerse-Agentic-Entertainment-OS: Camera asset ingest and integrity](docs/graphics/netflix/02-camera-asset-ingest-and-integrity.svg)
 
 **Concept and step-by-step architecture:** Validate source permission, checksum and media metadata before accepting asset. Preserve originals and derive metadata without changing original bytes.
 
@@ -625,7 +623,7 @@ These are independent proposed adaptations informed by public engineering writin
 
 ### 03. VFX shot review lifecycle
 
-[CineVerse-Agentic-Entertainment-OS: VFX shot review lifecycle](docs/graphics/netflix/03-vfx-shot-review-lifecycle.svg)
+![CineVerse-Agentic-Entertainment-OS: VFX shot review lifecycle](docs/graphics/netflix/03-vfx-shot-review-lifecycle.svg)
 
 **Concept and step-by-step architecture:** Track shot revision, reviewer notes and explicit acceptance. Revision branch produces new version and returns to review; approval applies only to exact master digest.
 
@@ -637,7 +635,7 @@ These are independent proposed adaptations informed by public engineering writin
 
 ### 04. Media continuity evidence graph
 
-[CineVerse-Agentic-Entertainment-OS: Media continuity evidence graph](docs/graphics/netflix/04-media-continuity-evidence-graph.svg)
+![CineVerse-Agentic-Entertainment-OS: Media continuity evidence graph](docs/graphics/netflix/04-media-continuity-evidence-graph.svg)
 
 **Concept and step-by-step architecture:** Map scene and shot evidence to character/prop/location constraints, compare with preceding shots and flag discontinuities for human review.
 
@@ -649,7 +647,7 @@ These are independent proposed adaptations informed by public engineering writin
 
 ### 05. Localization and accessibility planning
 
-[CineVerse-Agentic-Entertainment-OS: Localization and accessibility planning](docs/graphics/netflix/05-localization-and-accessibility-planning.svg)
+![CineVerse-Agentic-Entertainment-OS: Localization and accessibility planning](docs/graphics/netflix/05-localization-and-accessibility-planning.svg)
 
 **Concept and step-by-step architecture:** Derive localization drafts only from approved dialogue and shot descriptions. Align timing, language, rights and human review before export.
 
@@ -661,7 +659,7 @@ These are independent proposed adaptations informed by public engineering writin
 
 ### 06. Studio export release controls
 
-[CineVerse-Agentic-Entertainment-OS: Studio export release controls](docs/graphics/netflix/06-studio-export-release-controls.svg)
+![CineVerse-Agentic-Entertainment-OS: Studio export release controls](docs/graphics/netflix/06-studio-export-release-controls.svg)
 
 **Concept and step-by-step architecture:** Require approved rights, technical completeness and exact asset version before private export. Use original or licensed characters when consent missing.
 
@@ -703,6 +701,8 @@ See [Commercial Creator Studio](docs/COMMERCIAL_STUDIO.md) and [implementation](
 The local database is trusted-operator storage. A signed document hash is not proof of authenticity or legal rights. Use only original or properly licensed assets; no deceptive endorsements. Revocation blocks subsequent release actions, but existing external posts require separate removal. Platform approval, regulatory compliance, tax, refund, dispute and payment infrastructure are external requirements.
 
 ### Video intelligence and celebrity creative analytics
+
+![Video intelligence feedback architecture](docs/graphics/video-intelligence.svg)
 
 See [baseline implementation](video_intelligence.py), [video intelligence architecture](docs/VIDEO_INTELLIGENCE.md), [advanced implementation](video_intelligence_advanced.py) and [advanced runbook](docs/ADVANCED_VIDEO_INTELLIGENCE.md).
 

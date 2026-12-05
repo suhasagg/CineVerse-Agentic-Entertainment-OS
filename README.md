@@ -670,3 +670,14 @@ These are independent proposed adaptations informed by public engineering writin
 **Expected outputs, failure handling and validation:** No unauthorized celebrity likeness, automatic Netflix delivery or claim of studio integration.
 
 Public inspiration: [Netflix Technology Blog](https://netflixtechblog.com/production-media-management-transforming-media-workflows-by-leveraging-the-cloud-1174699e4a08). The reference describes Netflix's published work; the diagrams above are original application proposals for this repository.
+
+
+## Rights-cleared creator commerce (local operator workflow)
+
+The [Commercial Creator Studio](docs/COMMERCIAL_STUDIO.md) adds an operator-reviewed actor catalogue, scoped licences and revocation, render-bound commercial review, duplicate screening, AI disclosure, authorized public YouTube upload, Meta native-publishing handoff, publication evidence, finalized revenue import, deterministic royalty allocations, settlement reconciliation, a rights graph and private HTML revenue dashboard. Run `python commerce.py --help` from the repository root. Existing private creation workflows are unchanged. No actual celebrity contract, platform monetization approval, live API test, payment execution or deployed marketplace is claimed.
+
+```mermaid
+flowchart LR
+ A[Actor registry] --> B[Rights ledger] --> C[Render review] --> D[Disclosure and publishing] --> E[Verified receipts] --> F[Royalty ledger]
+ F --> G[Private dashboard]
+```

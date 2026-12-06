@@ -72,3 +72,9 @@ Review input id must match the commercial release/submission ID if integrated; r
 ## Operational gaps
 
 No automatic legal notice submission, copyright database, validated audio matching, policy crawler, real payment escrow, live platform certification, full jurisdiction rules database, C2PA signing or secure multi-tenant administration. Do not expose the trusted CLI publicly. Use authorized legal review and evidence storage, independently verify claims and source policies, sandbox media tools, add durable audit/access controls, and test all external releases before commercial operation.
+
+## Repository-specific release integration
+
+The public commercial YouTube uploader in commerce.py requires CINEVERSE_COMPLIANCE_DB before OAuth and rechecks it before the upload attempt. It sends the reviewed synthetic, made-for-kids and paid-product-placement declarations. Private creative previews remain separate. Manual social publishing must run the gate and verify native disclosures independently.
+
+For connected release paths set CINEVERSE_COMPLIANCE_DB to an absolute private SQLite path **different from the commerce/studio database** to avoid lock contention. For YouTube, Facebook and Instagram, both the release territory list and every applicable grant must use `["WORLDWIDE"]`, since the implementation cannot enforce geographic restrictions. Studio releases can use explicit country codes or a worldwide grant; the reviewed delivery scope and window must match the acquisition exactly. A new review, expired policy or rights withdrawal requires fresh clearance; recheck before any external action. A separate gate is not a platform certification, and external posts cannot be automatically recalled.

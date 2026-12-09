@@ -162,6 +162,12 @@ CINEVERSE_REQUIRE_LANGGRAPH=1 python app.py
 
 Open `http://127.0.0.1:8000`. Install FFmpeg for montage and set model/provider credentials using the variables in `.env.example`. For Windows PowerShell set `$env:CINEVERSE_REQUIRE_LANGGRAPH="1"` before running Python. For a local credential-free preview, use `CINEVERSE_REQUIRE_LANGGRAPH=0` and leave API keys unset. The Dockerfile requires native orchestration; optional PostgreSQL Compose is documented separately.
 
+## Android app
+
+CineVerse now includes an installable hybrid Android client for the original workspace: native media selection, fullscreen video, workspace connection and the existing responsive creator studio.
+
+[Android setup and build](android/README.md) · [Android screenshot gallery](docs/android/GALLERY.md) · [APK build and emulator gallery CI](https://github.com/suhasagg/CineVerse-Agentic-Entertainment-OS/actions/workflows/android.yml)
+
 ## Repository layout
 
 ```text

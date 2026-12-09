@@ -4,7 +4,7 @@ Installable Android client for the original CineVerse workspace. The app deliber
 
 ## Build and install
 
-Requires JDK 17, Gradle 8.9, Android SDK 35 and Android build tools. Open this directory in Android Studio, or from the repository root:
+Requires JDK 17, Gradle 8.11.1, Android SDK 36 and Android build tools. Open this directory in Android Studio, or from the repository root:
 
 ```bash
 gradle -p android :app:assembleDebug
@@ -36,3 +36,7 @@ This is a hybrid Android client, not a native rewrite or offline Python runtime.
 ## Native mobile tasks
 
 [30 native screens](SCREENS.md): searchable task directory, local drafts, and explicit workspace handoff.
+
+## Release candidate
+
+See [Google Play release preparation](PLAY_RELEASE.md) for API 36, upload-key signing and launch gates. Public deployment and store submission remain unverified.

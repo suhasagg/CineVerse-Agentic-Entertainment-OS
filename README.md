@@ -830,3 +830,8 @@ A separate trusted-operator compliance ledger binds a current, independently rev
 The public commercial YouTube uploader in commerce.py requires CINEVERSE_COMPLIANCE_DB before OAuth and rechecks it before the upload attempt. It sends the reviewed synthetic, made-for-kids and paid-product-placement declarations. Private creative previews remain separate. Manual social publishing must run the gate and verify native disclosures independently.
 
 Set `CINEVERSE_COMPLIANCE_DB` for the integrated release paths. Use a separate private database from the commercial ledger. Run `python compliance.py --help` and `python -m unittest discover -s tests -p test_compliance.py`. Real policy reviews, signed licences, permissioned references, channel evidence, provider credentials and external legal/technical validation are required. No automatic Content ID, legal service, platform-approved monetization, C2PA signing, real royalty payment, or production certification is claimed. All existing README graphics and detailed creative intelligence documentation remain intact.
+
+
+## Native Android task screens
+
+Explore 30 dedicated Android task-preparation screens with searchable navigation, local drafts, and explicit handoff to the original workspace. [Screen inventory and build instructions](android/SCREENS.md) · [Android emulator gallery](docs/android/GALLERY.md) · [Android builds](https://github.com/suhasagg/CineVerse-Agentic-Entertainment-OS/actions/workflows/android.yml).

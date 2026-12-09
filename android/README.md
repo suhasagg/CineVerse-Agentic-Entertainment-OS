@@ -29,6 +29,10 @@ Choose Connect and enter `http://10.0.2.2:8000` on an Android emulator. On a phy
 
 ## Validation and limits
 
-This is a hybrid Android client, not a native rewrite or offline Python runtime. The server must be reachable. Google Photos OAuth and external publishing need browser/provider-specific validation; WebXR availability depends on the device/browser and is not promised in WebView. Public multi-tenant deployment requires the launch gates in the existing deployment guide. The CI workflow builds a debug APK and captures nine real emulator screens against a disposable local workspace; screenshots are committed only if the test succeeds and the branch has not advanced. Existing mobile web previews are separately labeled in the gallery. No release signing or Play Store submission is included.
+This is a hybrid Android client, not a native rewrite or offline Python runtime. The server must be reachable. Google Photos OAuth and external publishing need browser/provider-specific validation; WebXR availability depends on the device/browser and is not promised in WebView. Public multi-tenant deployment requires the launch gates in the existing deployment guide. The CI workflow builds a debug APK and captures nine real workspace screens and 30 native task screens against a disposable local workspace; screenshots are committed only if the test succeeds and the branch has not advanced. Existing mobile web previews are separately labeled in the gallery. No release signing or Play Store submission is included.
 
 [Android screenshot gallery](../docs/android/GALLERY.md) · [API](../docs/API.md) · [Deployment](../docs/DEPLOYMENT.md)
+
+## Native mobile tasks
+
+[30 native screens](SCREENS.md): searchable task directory, local drafts, and explicit workspace handoff.

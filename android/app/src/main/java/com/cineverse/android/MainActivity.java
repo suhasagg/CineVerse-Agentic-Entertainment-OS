@@ -26,6 +26,7 @@ public final class MainActivity extends Activity {
     private SharedPreferences prefs;
     private URI workspace;
     private ValueCallback<Uri[]> pendingFiles;
+    private String pendingSection;
     private View fullscreen;
     private WebChromeClient.CustomViewCallback fullscreenCallback;
 
@@ -59,6 +60,9 @@ public final class MainActivity extends Activity {
         Button refresh = new Button(this); refresh.setText("Reload");
         refresh.setOnClickListener(v -> { if(workspace != null) web.reload(); else configure(); });
         bar.addView(refresh);
+        Button screens = new Button(this); screens.setText("Screens");
+        screens.setOnClickListener(v -> startActivityForResult(new Intent(this,ScreenCatalogActivity.class),42));
+        bar.addView(screens);
         Button settings = new Button(this); settings.setText("Connect");
         settings.setOnClickListener(v -> configure());
         bar.addView(settings);
@@ -99,7 +103,7 @@ public final class MainActivity extends Activity {
                 status.setVisibility(View.GONE);
                 progress.setVisibility(View.VISIBLE);
             }
-            @Override public void onPageFinished(WebView v,String url) { progress.setVisibility(View.GONE); }
+            @Override public void onPageFinished(WebView v,String url) { progress.setVisibility(View.GONE); if(pendingSection!=null) openSection(); }
             @Override public void onReceivedError(WebView v,WebResourceRequest req,WebResourceError error) {
                 if(req.isForMainFrame()) showStatus("Cannot reach the workspace. Check your private network and tap Reload.");
             }
@@ -197,8 +201,19 @@ public final class MainActivity extends Activity {
         root.removeView(fullscreen); fullscreen=null; shell.setVisibility(View.VISIBLE);
         WebChromeClient.CustomViewCallback cb=fullscreenCallback; fullscreenCallback=null; if(cb!=null)cb.onCustomViewHidden();
     }
+    private void openSection() {
+        if(pendingSection==null || workspace==null || web.getUrl()==null || !sameOrigin(Uri.parse(web.getUrl())))return;
+        String section=pendingSection; pendingSection=null;
+        String script="(function(){const el=document.querySelector('nav [data-tab="+section+"]');if(!el||!el.getClientRects().length)return false;el.click();return true;})()";
+        web.evaluateJavascript(script,value->{if(!"true".equals(value))showStatus("Sign in or finish loading, then select the workspace section: "+section);});
+    }
     @Override protected void onActivityResult(int request,int result,Intent data) {
         super.onActivityResult(request,result,data);
+        if(request==42){if(result==RESULT_OK && data!=null){
+            String chosen=data.getStringExtra("workspace_section");
+            for(String[] row:ScreenCatalogActivity.SCREENS)if(row[2].equals(chosen)){pendingSection=chosen;break;}
+            if(workspace==null)configure();else openSection();
+        }return;}
         if(request!=PICK_MEDIA || pendingFiles==null)return;
         ValueCallback<Uri[]> cb=pendingFiles; pendingFiles=null;
         if(result!=RESULT_OK || data==null) { cb.onReceiveValue(null); return; }

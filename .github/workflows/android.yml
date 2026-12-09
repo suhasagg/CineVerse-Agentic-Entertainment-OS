@@ -66,10 +66,10 @@ jobs:
             adb install -r android/app/build/outputs/apk/debug/app-debug.apk
             adb install -r -t android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
             adb shell am instrument -w com.cineverse.android.test/androidx.test.runner.AndroidJUnitRunner | tee "$RUNNER_TEMP/instrumentation.txt"
-            grep -F 'OK (1 test)' "$RUNNER_TEMP/instrumentation.txt"
+            grep -F 'OK (2 tests)' "$RUNNER_TEMP/instrumentation.txt"
             mkdir -p docs/android/screenshots
             adb pull /sdcard/Android/data/com.cineverse.android/files/gallery/. docs/android/screenshots/
-            test "$(find docs/android/screenshots -maxdepth 1 -name '*.png' | wc -l)" -eq 9
+            test "$(find docs/android/screenshots -maxdepth 1 -name '*.png' | wc -l)" -eq 39
       - name: Upload emulator screenshots
         uses: actions/upload-artifact@v4
         with:
